@@ -100,7 +100,7 @@ const Services: React.FC = () => {
                   onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
                   className="flex-1 min-w-0 text-base lg:text-lg py-3 px-3 bg-blue-600 hover:bg-blue-500 text-white font-bold rounded-md transition-colors whitespace-nowrap"
                 >
-                  Get Business Quote
+                  Get Quote
                 </button>
                 <a
                   href="/commercial"
