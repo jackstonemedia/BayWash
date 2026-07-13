@@ -1,55 +1,1328 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>BayWash Exterior</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <script>
-      tailwind.config = {
-        theme: {
-          extend: {
-            fontFamily: {
-              sans: ['Inter', 'sans-serif'],
-              display: ['Montserrat', 'sans-serif'],
-            }
-          }
-        }
-      }
-    </script>
-    <style>
-      body {
-        font-family: 'Inter', sans-serif;
-        background-color: #0f172a; /* Slate 900 */
-        color: #ffffff; /* White text */
-        overflow-x: hidden;
-      }
-      .scrollbar-hide::-webkit-scrollbar {
-          display: none;
-      }
-      .scrollbar-hide {
-          -ms-overflow-style: none;
-          scrollbar-width: none;
-      }
-    </style>
-  <script type="importmap">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<!-- ============ SEO ============ -->
+<title>Pressure Washing & Window Cleaning in San Jose & the South Bay | Bay Wash</title>
+<meta name="description" content="Bay Wash provides professional pressure washing and window cleaning for homes and businesses in San Jose, Santa Clara, Sunnyvale, and across the South Bay. Licensed, insured, eco-friendly, and backed by 4+ years of experience. Free quotes." />
+<meta name="keywords" content="pressure washing San Jose, window cleaning South Bay, power washing Santa Clara, driveway cleaning, commercial window cleaning, storefront pressure washing, exterior cleaning Sunnyvale, house washing Cupertino" />
+<link rel="canonical" href="https://baywash.com/" /> <!-- update to your live domain -->
+
+<!-- Open Graph / social sharing -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Bay Wash — Pressure Washing & Window Cleaning in the South Bay" />
+<meta property="og:description" content="Professional exterior cleaning for South Bay homes and businesses. Licensed, insured, eco-friendly. Free quotes." />
+<meta property="og:url" content="https://baywash.com/" />
+<meta property="og:locale" content="en_US" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Bay Wash — Pressure Washing & Window Cleaning in the South Bay" />
+<meta name="twitter:description" content="Professional exterior cleaning for South Bay homes and businesses. Free quotes." />
+
+<!-- Local business structured data for Google -->
+<script type="application/ld+json">
 {
-  "imports": {
-    "react": "https://esm.sh/react@^19.2.3",
-    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
-    "react/": "https://esm.sh/react@^19.2.3/",
-    "framer-motion": "https://esm.sh/framer-motion@^12.26.2",
-    "lucide-react": "https://esm.sh/lucide-react@^0.562.0"
-  }
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Bay Wash",
+  "description": "Professional pressure washing and window cleaning for residential and commercial properties across the South Bay Area.",
+  "telephone": "+1-408-455-6504",
+  "email": "mediajackstone@gmail.com",
+  "url": "https://baywash.com/",
+  "priceRange": "$$",
+  "areaServed": ["San Jose CA","Santa Clara CA","Sunnyvale CA","Cupertino CA","Campbell CA","Los Gatos CA","Saratoga CA","Milpitas CA","Mountain View CA","Los Altos CA"],
+  "makesOffer": [
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Residential Pressure Washing"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Commercial Pressure Washing"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Residential Window Cleaning"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Commercial Window Cleaning"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Recurring Exterior Maintenance Plans"}}
+  ]
 }
 </script>
-<link rel="stylesheet" href="/index.css">
+
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2.7C12 2.7 5.5 10 5.5 14.5a6.5 6.5 0 0 0 13 0C18.5 10 12 2.7 12 2.7Z' fill='%231FA2E0'/%3E%3C/svg%3E">
+<meta property="og:image" content="https://baywash.com/assets/before-after-siding.jpg" /> <!-- update to your live domain -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"Do I need to be home during the service?","acceptedAnswer":{"@type":"Answer","text":"Not for exterior work. As long as we can access the areas being cleaned and an outdoor water spigot, you can go about your day. We confirm everything by text before we start and send photos when the job is done."}},
+    {"@type":"Question","name":"How long does a typical job take?","acceptedAnswer":{"@type":"Answer","text":"Most residential jobs take 1 to 3 hours depending on size and scope. A whole-home exterior refresh usually runs a half day. Commercial timelines vary — we scope them in your quote and schedule around your business hours."}},
+    {"@type":"Question","name":"What about my plants and pets?","acceptedAnswer":{"@type":"Answer","text":"We pre-rinse and cover landscaping near work areas, use biodegradable low-runoff solutions, and rinse everything down when we finish. Keep pets indoors while we work and everything stays safe."}},
+    {"@type":"Question","name":"Do you bring your own water?","acceptedAnswer":{"@type":"Answer","text":"For most residential jobs we use your outdoor spigot — a full service typically uses only a few dollars' worth of water. For commercial sites or properties without water access, we can arrange to bring our own supply."}},
+    {"@type":"Question","name":"How much will it cost?","acceptedAnswer":{"@type":"Answer","text":"Pressure washing typically runs $0.10 to $0.50 per square foot and window cleaning $4 to $8 per window, at standard California market rates. Every job is quoted free upfront based on size, condition, and scope."}},
+    {"@type":"Question","name":"Are you licensed and insured?","acceptedAnswer":{"@type":"Answer","text":"Yes — Bay Wash is fully licensed and carries liability coverage on every project, and every job is backed by our satisfaction guarantee."}}
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy-950:#06182E;
+    --navy-900:#0A2440;
+    --navy-800:#0F3157;
+    --navy-700:#164271;
+    --sky-500:#1FA2E0;
+    --sky-400:#43B7EC;
+    --sky-100:#E1F2FC;
+    --mist:#F2F7FB;
+    --white:#FFFFFF;
+    --ink:#12283F;
+    --slate:#4E637A;
+    --line:#DCE7F0;
+    --radius:14px;
+    --shadow-sm:0 1px 3px rgba(10,36,64,.08), 0 4px 14px rgba(10,36,64,.06);
+    --shadow-md:0 6px 24px rgba(10,36,64,.14);
+    --max:1160px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation:none!important;transition:none!important}
+  }
+  body{
+    font-family:'Public Sans',system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--white);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  img,svg{display:block}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--sky-500);outline-offset:2px;border-radius:4px}
+
+  h1,h2,h3,.wordmark{font-family:'Archivo',sans-serif;letter-spacing:-0.015em;line-height:1.12}
+  h1{font-weight:900}
+  h2{font-weight:800;font-size:clamp(1.7rem,3.4vw,2.4rem)}
+  h3{font-weight:700}
+
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+  section{padding:88px 0}
+  .eyebrow{
+    display:inline-block;font-family:'Archivo',sans-serif;font-weight:700;
+    font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--sky-500);margin-bottom:14px;
+  }
+  .section-head{max-width:680px;margin-bottom:48px}
+  .section-head p{color:var(--slate);margin-top:12px;font-size:1.05rem}
+  .section-head.center{margin-left:auto;margin-right:auto;text-align:center}
+
+  /* ============ NAV ============ */
+  header{
+    position:sticky;top:0;z-index:50;background:var(--white);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    max-width:var(--max);margin:0 auto;padding:14px 24px;
+    display:flex;align-items:center;gap:28px;
+  }
+  .wordmark{
+    display:flex;align-items:center;gap:9px;font-weight:900;
+    font-size:1.28rem;text-decoration:none;color:var(--navy-900);
+  }
+  .wordmark svg{flex:none}
+  .nav-links{display:flex;gap:26px;list-style:none;margin-left:auto}
+  .nav-links a{
+    text-decoration:none;font-weight:600;font-size:.94rem;color:var(--slate);
+    transition:color .15s;
+  }
+  .nav-links a:hover{color:var(--navy-900)}
+  .nav-cta{display:flex;align-items:center;gap:18px}
+  .nav-phone{
+    text-decoration:none;font-weight:700;font-size:.94rem;color:var(--navy-900);
+    white-space:nowrap;
+  }
+  .btn{
+    display:inline-block;font-family:'Archivo',sans-serif;font-weight:700;
+    font-size:.98rem;text-decoration:none;border-radius:10px;
+    padding:13px 26px;border:2px solid transparent;cursor:pointer;
+    transition:background .15s,color .15s,border-color .15s,transform .1s;
+    text-align:center;
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn-primary{background:var(--sky-500);color:var(--white)}
+  .btn-primary:hover{background:var(--sky-400)}
+  .btn-ghost{border-color:rgba(255,255,255,.55);color:var(--white)}
+  .btn-ghost:hover{border-color:var(--white);background:rgba(255,255,255,.08)}
+  .btn-sm{padding:10px 20px;font-size:.9rem}
+
+  .menu-toggle{
+    display:none;margin-left:auto;background:none;border:0;cursor:pointer;padding:6px;
+  }
+  .menu-toggle svg{width:26px;height:26px;stroke:var(--navy-900)}
+
+  @media (max-width:900px){
+    .nav-links,.nav-phone{display:none}
+    .menu-toggle{display:block}
+    .nav-cta .btn{display:none}
+    .nav.open .nav-links{
+      display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;
+      background:var(--white);border-bottom:1px solid var(--line);
+      padding:18px 24px 22px;gap:16px;box-shadow:var(--shadow-md);
+    }
+  }
+
+  /* ============ HERO ============ */
+  .hero{
+    background:
+      radial-gradient(1100px 500px at 85% -10%, rgba(31,162,224,.22), transparent 60%),
+      linear-gradient(160deg, var(--navy-900) 0%, var(--navy-950) 70%);
+    color:var(--white);
+    padding:84px 0 0;
+    overflow:hidden;
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;
+    padding-bottom:96px;
+  }
+  .hero h1{
+    font-size:clamp(2.3rem,4.6vw,3.55rem);
+    margin-bottom:20px;
+  }
+  .hero h1 .accent{color:var(--sky-400)}
+  .hero-sub{
+    color:#B9CDE0;font-size:1.13rem;max-width:34rem;margin-bottom:34px;
+  }
+  .hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+  .hero-note{
+    margin-top:26px;display:flex;align-items:center;gap:10px;
+    color:#8FAAC4;font-size:.9rem;font-weight:500;
+  }
+  .hero-note svg{flex:none}
+
+  /* Before / After slider */
+  .ba-card{position:relative}
+  .ba{
+    position:relative;aspect-ratio:4/3.1;border-radius:var(--radius);
+    overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.4);
+    --pos:54%;
+    touch-action:none;
+  }
+  .ba-layer{position:absolute;inset:0}
+  .ba-before{
+    background:url("assets/before.jpg") center/cover no-repeat;
+  }
+  .ba-after{
+    background:url("assets/after.jpg") center/cover no-repeat;
+    clip-path:inset(0 calc(100% - var(--pos)) 0 0);
+  }
+  .ba-handle{
+    position:absolute;top:0;bottom:0;left:var(--pos);width:3px;
+    background:var(--white);transform:translateX(-50%);pointer-events:none;
+    box-shadow:0 0 12px rgba(0,0,0,.35);
+  }
+  .ba-grip{
+    position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+    width:46px;height:46px;border-radius:50%;background:var(--white);
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 4px 14px rgba(0,0,0,.35);
+  }
+  .ba-grip svg{stroke:var(--navy-900)}
+  .ba-label{
+    position:absolute;top:14px;font-family:'Archivo',sans-serif;font-weight:800;
+    font-size:.72rem;letter-spacing:.12em;padding:6px 12px;border-radius:999px;
+    pointer-events:none;
+  }
+  .ba-label.after{left:14px;background:var(--sky-500);color:var(--white)}
+  .ba-label.before{right:14px;background:rgba(6,24,46,.72);color:#D6E4F0}
+  .ba input[type=range]{
+    position:absolute;inset:0;width:100%;height:100%;opacity:0;
+    cursor:ew-resize;margin:0;
+  }
+  .ba-caption{
+    margin-top:14px;text-align:center;color:#8FAAC4;font-size:.86rem;
+  }
+  .hero-wave{display:block;width:100%;margin-bottom:-1px}
+
+  @media (max-width:900px){
+    .hero{padding-top:56px}
+    .hero-grid{grid-template-columns:1fr;gap:44px;padding-bottom:72px}
+  }
+
+  /* ============ VALUE PROP — openable cards ============ */
+  .value{background:var(--white);padding-bottom:64px}
+  .value-grid{
+    display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:1fr;gap:30px 20px;
+  }
+  .value-card{
+    position:relative;height:216px;perspective:1100px;
+    background:none;border:0;padding:0;margin:0;cursor:pointer;
+    text-align:left;font:inherit;color:inherit;width:100%;
+  }
+  .value-card:focus-visible{outline:3px solid var(--sky-500);outline-offset:3px;border-radius:var(--radius)}
+  .value-inner{
+    position:absolute;inset:0;display:block;
+    transform-style:preserve-3d;
+    transition:transform .55s cubic-bezier(.35,.15,.25,1);
+  }
+  .value-card.open .value-inner{transform:rotateY(180deg)}
+  .value-face{
+    position:absolute;inset:0;display:flex;flex-direction:column;
+    -webkit-backface-visibility:hidden;backface-visibility:hidden;
+    border:1px solid var(--line);border-radius:var(--radius);background:var(--white);
+    transition:box-shadow .2s,border-color .2s;overflow:hidden;
+  }
+  .value-card:hover .value-face{box-shadow:var(--shadow-sm);border-color:#C4D6E6}
+  .value-back{
+    transform:rotateY(180deg);
+    border-color:var(--sky-500)!important;
+    background:var(--white);
+  }
+  .value-head{
+    display:flex;align-items:center;gap:14px;padding:22px 22px 0;
+    font-family:'Archivo',sans-serif;font-weight:700;font-size:1.02rem;
+    letter-spacing:-0.015em;
+  }
+  .value-title{flex:1;line-height:1.25}
+  .value-icon{
+    width:44px;height:44px;border-radius:10px;background:var(--sky-100);
+    display:flex;align-items:center;justify-content:center;flex:none;
+  }
+  .value-icon svg{stroke:var(--sky-500)}
+  .value-flip-ic{flex:none;display:flex;color:var(--slate);transition:transform .3s,color .2s}
+  .value-flip-ic svg{stroke:currentColor}
+  .value-card:hover .value-flip-ic{color:var(--sky-500);transform:rotate(-45deg)}
+  .value-short{display:block;padding:12px 22px 20px;color:var(--slate);font-size:.93rem;line-height:1.55}
+  .value-back-title{
+    display:block;font-family:'Archivo',sans-serif;font-weight:800;font-size:.76rem;
+    letter-spacing:.12em;text-transform:uppercase;color:var(--sky-500);
+    padding:20px 22px 0;
+  }
+  .value-long{display:block;flex:1;padding:10px 22px 20px;color:var(--slate);font-size:.92rem;line-height:1.55;overflow:auto}
+  @media (max-width:1000px){
+    .value-grid{grid-template-columns:repeat(2,1fr)}
+    .value-card{height:196px}
+  }
+  @media (max-width:620px){
+    .value-grid{grid-template-columns:1fr}
+    .value-card{height:226px}
+  }
+
+  /* ============ PRICING BAND — centered, integrated ============ */
+  .pricing{
+    background:
+      radial-gradient(800px 380px at 50% 20%, rgba(31,162,224,.16), transparent 60%),
+      linear-gradient(170deg, var(--navy-900), var(--navy-950));
+    color:var(--white);text-align:center;
+    padding:0;
+  }
+  .pricing .section-head{margin-left:auto;margin-right:auto;text-align:center;margin-bottom:44px}
+  .pricing h2{color:var(--white)}
+  .pricing .section-head p{color:#AEC6DC}
+  .rate-cards{
+    display:flex;gap:22px;justify-content:center;flex-wrap:wrap;
+  }
+  .rate-card{
+    background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14);
+    border-radius:var(--radius);padding:34px 44px;min-width:280px;
+    backdrop-filter:blur(4px);
+  }
+  .rate-card .rate-label{
+    font-family:'Archivo',sans-serif;font-weight:700;font-size:.8rem;
+    letter-spacing:.12em;text-transform:uppercase;color:var(--sky-400);
+  }
+  .rate-card .rate{
+    font-family:'Archivo',sans-serif;font-weight:900;font-size:2.3rem;
+    margin:10px 0 4px;line-height:1.1;
+  }
+  .rate-card .rate span{font-size:1rem;font-weight:700;color:#AEC6DC}
+  .rate-card .rate-unit{color:#8FAAC4;font-size:.92rem;font-weight:500}
+  .pricing-fineprint{
+    margin:32px auto 0;max-width:34rem;color:#8FAAC4;font-size:.92rem;
+  }
+  .pricing .btn{margin-top:30px}
+
+  /* ============ SERVICES — residential / commercial tabs ============ */
+  .services{background:var(--mist)}
+  .tabs{
+    display:flex;gap:6px;background:var(--white);border:1px solid var(--line);
+    border-radius:999px;padding:6px;width:max-content;margin:0 auto 44px;
+  }
+  .tab-btn{
+    font-family:'Archivo',sans-serif;font-weight:700;font-size:.98rem;
+    padding:12px 34px;border-radius:999px;border:0;background:transparent;
+    color:var(--slate);cursor:pointer;transition:background .15s,color .15s;
+    display:flex;align-items:center;gap:9px;
+  }
+  .tab-btn svg{stroke:currentColor}
+  .tab-btn[aria-selected="true"]{background:var(--navy-900);color:var(--white)}
+  .tab-btn:not([aria-selected="true"]):hover{color:var(--navy-900)}
+  .services-grid{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:22px;
+  }
+  .service-card{
+    background:var(--white);border-radius:var(--radius);padding:30px 28px;
+    box-shadow:var(--shadow-sm);display:flex;flex-direction:column;gap:12px;
+  }
+  .service-card .value-icon{margin-bottom:2px}
+  .service-card h3{font-size:1.14rem}
+  .service-card p{color:var(--slate);font-size:.95rem;flex:1}
+  .service-card a{
+    font-weight:700;font-size:.92rem;text-decoration:none;color:var(--sky-500);
+  }
+  .service-card a:hover{color:var(--navy-800)}
+  .service-tagline{
+    text-align:center;color:var(--slate);font-size:.98rem;max-width:44rem;
+    margin:0 auto 36px;
+  }
+  .plan-banner{
+    margin-top:26px;
+    background:linear-gradient(120deg,var(--white) 35%,var(--sky-100));
+    border:1px solid var(--line);color:var(--ink);
+    border-radius:var(--radius);padding:30px 32px;
+    display:flex;align-items:center;gap:24px;box-shadow:var(--shadow-sm);
+  }
+  .plan-banner h3{color:var(--navy-900);font-size:1.18rem}
+  .plan-banner p{color:var(--slate);font-size:.95rem}
+  .plan-banner .value-icon{background:var(--navy-900)}
+  .plan-banner .value-icon svg{stroke:var(--sky-400)}
+  .btn-navy{background:var(--navy-900);color:var(--white)}
+  .btn-navy:hover{background:var(--navy-800)}
+  .plan-banner .btn{flex:none}
+  [hidden]{display:none!important}
+  @media (max-width:960px){.services-grid{grid-template-columns:1fr 1fr}}
+  @media (max-width:640px){
+    .services-grid{grid-template-columns:1fr}
+    .tabs{width:100%;justify-content:center}
+    .tab-btn{flex:1;justify-content:center;padding:12px 10px}
+    .plan-banner{flex-direction:column;align-items:flex-start}
+  }
+
+  /* ============ TEAM ============ */
+  .team{background:var(--mist)}
+  .team-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .team-story p{color:var(--slate);font-size:1.03rem;margin-top:16px}
+  .team-stat{display:flex;gap:36px;margin-top:32px}
+  .team-stat div strong{
+    display:block;font-family:'Archivo',sans-serif;font-weight:900;
+    font-size:2rem;color:var(--navy-900);line-height:1.1;
+  }
+  .team-stat div span{color:var(--slate);font-size:.88rem;font-weight:500}
+  .founders{display:grid;gap:20px}
+  .founder-card{
+    display:flex;align-items:center;gap:18px;border:1px solid var(--line);
+    border-radius:var(--radius);padding:20px 22px;background:var(--white);
+  }
+  .avatar{
+    width:62px;height:62px;border-radius:50%;flex:none;
+    background:linear-gradient(140deg,var(--navy-800),var(--navy-950));
+    color:var(--sky-400);display:flex;align-items:center;justify-content:center;
+    font-family:'Archivo',sans-serif;font-weight:800;font-size:1.1rem;
+  }
+  .founder-card h3{font-size:1.04rem}
+  .founder-card p{color:var(--slate);font-size:.88rem}
+  @media (max-width:900px){.team-grid{grid-template-columns:1fr;gap:40px}}
+
+  /* ============ SERVICE AREA ============ */
+  .areas{background:var(--white);text-align:center}
+  .areas .section-head{margin:0 auto 40px}
+  .city-badges{
+    display:flex;flex-wrap:wrap;gap:12px;justify-content:center;max-width:760px;margin:0 auto;
+  }
+  .city{
+    background:var(--mist);border:1px solid var(--line);border-radius:999px;
+    padding:10px 22px;font-weight:600;font-size:.95rem;color:var(--navy-800);
+  }
+  .areas-note{margin-top:28px;color:var(--slate);font-size:.95rem}
+  .areas-note a{color:var(--sky-500);font-weight:700;text-decoration:none}
+
+  /* ============ TRUST + QUOTE ============ */
+  .quote-section{
+    background:
+      radial-gradient(900px 420px at 15% 30%, rgba(31,162,224,.18), transparent 60%),
+      linear-gradient(165deg, var(--navy-900), var(--navy-950));
+    color:var(--white);
+    padding-top:0;
+  }
+  .trust-bar{
+    display:flex;flex-wrap:wrap;gap:18px 44px;justify-content:center;
+    padding-bottom:56px;margin-bottom:56px;border-bottom:1px solid rgba(255,255,255,.12);
+  }
+  .trust-item{display:flex;align-items:center;gap:10px;font-weight:600;font-size:.97rem}
+  .trust-item svg{stroke:var(--sky-400);flex:none}
+  .quote-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:start}
+  .quote-copy h2{color:var(--white)}
+  .quote-copy p{color:#AEC6DC;margin-top:14px;font-size:1.05rem;max-width:26rem}
+  .quote-copy .nav-phone{
+    display:inline-flex;align-items:center;gap:10px;color:var(--white);
+    font-size:1.15rem;margin-top:26px;
+  }
+  .quote-copy .nav-phone svg{stroke:var(--sky-400)}
+  form{
+    background:var(--white);border-radius:var(--radius);padding:32px;
+    display:grid;grid-template-columns:1fr 1fr;gap:18px;color:var(--ink);
+    box-shadow:0 18px 50px rgba(0,0,0,.35);
+  }
+  .field{display:flex;flex-direction:column;gap:6px}
+  .field.full{grid-column:span 2}
+  label{font-weight:600;font-size:.86rem}
+  input,select{
+    font:inherit;padding:12px 14px;border:1px solid #C9D7E3;border-radius:9px;
+    background:var(--white);color:var(--ink);width:100%;
+  }
+  input:focus,select:focus{outline:3px solid var(--sky-100);border-color:var(--sky-500)}
+  form .btn{grid-column:span 2;width:100%}
+  .form-fineprint{grid-column:span 2;font-size:.8rem;color:var(--slate);text-align:center}
+  .form-success{grid-column:span 2;display:none;text-align:center;padding:34px 10px}
+  .form-success h3{font-size:1.3rem;margin-bottom:8px}
+  .form-success p{color:var(--slate)}
+  form.sent .field,form.sent .btn,form.sent .form-fineprint{display:none}
+  form.sent .form-success{display:block}
+  .form-error{grid-column:span 2;display:none;font-size:.85rem;color:#c0392b;text-align:center;padding:8px 0}
+  form.error .form-error{display:block}
+  @media (max-width:900px){
+    .quote-grid{grid-template-columns:1fr}
+    form{grid-template-columns:1fr}
+    .field.full,form .btn,.form-fineprint,.form-success{grid-column:span 1}
+  }
+
+  /* ============ FOOTER ============ */
+  footer{background:var(--navy-950);color:#8FAAC4;padding:52px 0 40px}
+  .footer-grid{
+    display:flex;flex-wrap:wrap;gap:36px;justify-content:space-between;align-items:flex-start;
+  }
+  footer .wordmark{color:var(--white)}
+  .footer-col p{font-size:.9rem;max-width:22rem;margin-top:12px}
+  .footer-col ul{list-style:none;display:flex;flex-direction:column;gap:10px;margin-top:12px}
+  .footer-col a{text-decoration:none;font-size:.92rem}
+  .footer-col a:hover{color:var(--white)}
+  .footer-col h3{color:var(--white);font-size:.95rem}
+  .copyright{
+    margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,255,.1);
+    font-size:.82rem;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;
+  }
+
+  /* ============ WAVE SYSTEM ============ */
+  .wave-top,.wave-bottom{display:block;width:100%;height:60px}
+  .wave-top{margin-bottom:64px}
+  .wave-bottom{margin-top:76px;margin-bottom:-1px}
+  .wave-sep{line-height:0;background:var(--from)}
+  .wave-sep svg{width:100%;height:56px;display:block}
+  .wave-sep path{fill:var(--to)}
+  .wave-sep.flip svg{transform:scaleX(-1)}
+  /* faint wave-line texture inside the navy bands */
+  .pricing,.quote-section{position:relative}
+  .pricing::before,.quote-section::before{
+    content:"";position:absolute;inset:0;pointer-events:none;opacity:.045;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='26' viewBox='0 0 140 26'%3E%3Cpath d='M0 13 C17.5 4 35 4 52.5 13 C70 22 87.5 22 105 13 C122.5 4 140 4 157.5 13' fill='none' stroke='%23FFFFFF' stroke-width='2'/%3E%3C/svg%3E");
+    background-size:140px 26px;
+  }
+  .pricing > *,.quote-section > *{position:relative}
+  /* wave squiggle accent under headings */
+  .squiggle{width:80px;height:20px;margin:14px auto 0}
+  .squiggle.left{margin-left:0}
+  .squiggle path{stroke:var(--sky-500);stroke-width:3;fill:none;stroke-linecap:round}
+
+  /* ============ RECENT WORK ============ */
+  .work{background:var(--white)}
+  .work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .work-card{
+    margin:0;background:var(--white);border:1px solid var(--line);
+    border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);
+    display:flex;flex-direction:column;
+  }
+  .work-media{width:100%;aspect-ratio:1/1.12;object-fit:cover;display:block;background:var(--navy-950)}
+  .work-card figcaption{padding:14px 18px;font-size:.9rem;font-weight:600;color:var(--slate)}
+  @media (max-width:900px){.work-grid{grid-template-columns:1fr}.work-media{aspect-ratio:4/3.4}}
+
+  /* ============ FAQ ============ */
+  .faq{background:var(--mist)}
+  .faq-list{max-width:780px;margin:0 auto;display:grid;gap:14px}
+  details.faq-item{
+    background:var(--white);border:1px solid var(--line);border-radius:12px;
+    transition:border-color .2s,box-shadow .2s;
+  }
+  details.faq-item:hover{border-color:#C4D6E6}
+  details.faq-item[open]{border-color:var(--sky-500);box-shadow:var(--shadow-sm)}
+  details.faq-item summary{
+    list-style:none;cursor:pointer;padding:19px 22px;
+    display:flex;align-items:center;justify-content:space-between;gap:16px;
+    font-family:'Archivo',sans-serif;font-weight:700;font-size:1rem;color:var(--navy-900);
+  }
+  details.faq-item summary::-webkit-details-marker{display:none}
+  .faq-chev{flex:none;display:flex;transition:transform .2s}
+  .faq-chev svg{stroke:var(--slate)}
+  details.faq-item[open] .faq-chev{transform:rotate(180deg)}
+  details.faq-item[open] .faq-chev svg{stroke:var(--sky-500)}
+  .faq-a{padding:0 22px 20px;color:var(--slate);font-size:.95rem}
+
+  /* ============ HOW IT WORKS ============ */
+  .how{background:var(--white)}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;max-width:980px;margin:0 auto}
+  .step{text-align:center;padding:0 8px}
+  .step-num{
+    width:56px;height:56px;border-radius:50%;margin:0 auto 18px;
+    background:var(--navy-900);color:var(--sky-400);
+    display:flex;align-items:center;justify-content:center;
+    font-family:'Archivo',sans-serif;font-weight:800;font-size:1.15rem;
+    box-shadow:var(--shadow-sm);
+  }
+  .step h3{font-size:1.08rem;margin-bottom:8px}
+  .step p{color:var(--slate);font-size:.94rem}
+  @media (max-width:760px){.steps{grid-template-columns:1fr;gap:34px}}
+
+  /* ============ STICKY MOBILE CTA ============ */
+  .mobile-cta{
+    position:fixed;bottom:0;left:0;right:0;z-index:60;display:none;gap:10px;
+    padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+    background:rgba(255,255,255,.96);backdrop-filter:blur(8px);
+    border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(10,36,64,.1);
+  }
+  .mobile-cta .btn{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;padding:13px 10px}
+  .mobile-cta svg{flex:none}
+  @media (max-width:900px){
+    .mobile-cta{display:flex}
+    body{padding-bottom:76px}
+  }
+
+  /* form error fallback */
+  .form-error{
+    grid-column:span 2;display:none;text-align:center;padding:14px;
+    background:#FDF1F1;border:1px solid #F0C9C9;border-radius:10px;
+    color:#8C3B3B;font-size:.9rem;
+  }
+  .form-error a{font-weight:700;color:#8C3B3B}
+  form.error .form-error{display:block}
+  @media (max-width:900px){.form-error{grid-column:span 1}}
+
+  /* Scroll reveal */
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}}
+</style>
 </head>
-  <body>
-    <div id="root"></div>
-  <script type="module" src="/index.tsx"></script>
+<body>
+
+<!-- ============ NAV ============ -->
+<header>
+  <nav class="nav" id="nav" aria-label="Main navigation">
+    <a class="wordmark" href="#top" aria-label="Bay Wash home">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M12 2.7C12 2.7 5.5 10 5.5 14.5a6.5 6.5 0 0 0 13 0C18.5 10 12 2.7 12 2.7Z" fill="#1FA2E0"/>
+        <path d="M9 15.2a3.2 3.2 0 0 0 3 3" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
+      </svg>
+      BAY WASH
+    </a>
+    <ul class="nav-links">
+      <li><a href="#why">Why Bay Wash</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#work">Our Work</a></li>
+      <li><a href="#team">About Us</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a class="nav-phone" href="tel:+14084556504">(408) 455-6504</a>
+      <a class="btn btn-primary btn-sm" href="#quote">Get a Free Quote</a>
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <path d="M4 7h16M4 12h16M4 17h16"/>
+      </svg>
+    </button>
+  </nav>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<div class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Your Property, <span class="accent">Spotless.</span> Every&nbsp;Time.</h1>
+      <p class="hero-sub">Professional pressure washing and window cleaning in San Jose and across the South Bay — for homes and businesses, one-time deep cleans or routine plans. Done right by people who've spent years doing the work themselves.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="#quote">Get a Free Quote</a>
+        <a class="btn btn-ghost" href="#services">See Our Services</a>
+      </div>
+      <p class="hero-note">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#43B7EC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+        Licensed &amp; insured · Serving San Jose and the greater South Bay
+      </p>
+    </div>
+
+    <div class="ba-card">
+      <div class="ba" id="ba" role="img" aria-label="Before and after comparison of white vinyl siding cleaned by Bay Wash">
+        <div class="ba-layer ba-before" aria-hidden="true"></div>
+        <div class="ba-layer ba-after" aria-hidden="true"></div>
+        <span class="ba-label after">AFTER</span>
+        <span class="ba-label before">BEFORE</span>
+        <div class="ba-handle" aria-hidden="true">
+          <div class="ba-grip">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 7-5 5 5 5M15 7l5 5-5 5"/></svg>
+          </div>
+        </div>
+        <input type="range" min="8" max="92" value="54" id="baRange" aria-label="Compare before and after cleaning" />
+      </div>
+      <p class="ba-caption">Drag to compare · Real Bay Wash results on vinyl siding</p>
+    </div>
+  </div>
+  <svg class="hero-wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,40 C240,70 480,5 720,25 C960,45 1200,70 1440,30 L1440,70 L0,70 Z" fill="#FFFFFF"/>
+  </svg>
+</div>
+
+<!-- ============ VALUE PROP — six openable cards ============ -->
+<section class="value" id="why">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Why Bay Wash</span>
+      <h2>Why South Bay Homeowners and Businesses Choose Bay Wash</h2>
+      <svg class="squiggle" viewBox="0 0 80 20" aria-hidden="true"><path d="M3 12 C11 5 19 5 27 12 C35 19 43 19 51 12 C59 5 67 5 75 12"/></svg>
+      <p>Six reasons our customers call us back — tap any card to flip it over.</p>
+    </div>
+    <div class="value-grid">
+
+      <button class="value-card reveal" type="button" aria-expanded="false">
+        <span class="value-inner">
+          <span class="value-face value-front" aria-hidden="false">
+            <span class="value-head">
+              <span class="value-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V9l6-5 6 5M9 21v-6h4v6M15 21V11h6v10M2 21h21"/></svg></span>
+              <span class="value-title">Residential &amp; Commercial</span>
+              <span class="value-flip-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36M21 3v6h-6"/></svg></span>
+            </span>
+            <span class="value-short">Homes, storefronts, offices, HOAs — every property type.</span>
+          </span>
+          <span class="value-face value-back" aria-hidden="true">
+            <span class="value-back-title">Residential &amp; Commercial</span>
+            <span class="value-long">From a single-family driveway in Willow Glen to a multi-tenant storefront on a busy commercial corridor, our crew shows up equipped for the job. One team, one standard of clean — whatever the property.</span>
+          </span>
+        </span>
+      </button>
+
+      <button class="value-card reveal" type="button" aria-expanded="false">
+        <span class="value-inner">
+          <span class="value-face value-front" aria-hidden="false">
+            <span class="value-head">
+              <span class="value-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 2v4h4M21 6l-4-4M7 22v-4H3M3 18l4 4M21 12a9 9 0 0 1-15 6.7M3 12a9 9 0 0 1 15-6.7"/></svg></span>
+              <span class="value-title">One-Time or Routine</span>
+              <span class="value-flip-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36M21 3v6h-6"/></svg></span>
+            </span>
+            <span class="value-short">A single deep clean or a set-it-and-forget-it schedule.</span>
+          </span>
+          <span class="value-face value-back" aria-hidden="true">
+            <span class="value-back-title">One-Time or Routine</span>
+            <span class="value-long">Book a one-time refresh before a listing or an event — or put your property on a monthly, quarterly, or seasonal plan and never think about it again. Plan members get priority booking and preferred rates.</span>
+          </span>
+        </span>
+      </button>
+
+      <button class="value-card reveal" type="button" aria-expanded="false">
+        <span class="value-inner">
+          <span class="value-face value-front" aria-hidden="false">
+            <span class="value-head">
+              <span class="value-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l7 7M4 4H2m2 0V2m9 9 8.5 8.5a2.1 2.1 0 1 1-3 3L10 14m1-3-1 3m5-9 4 4M18 2l4 4"/></svg></span>
+              <span class="value-title">Full-Surface Pressure Washing</span>
+              <span class="value-flip-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36M21 3v6h-6"/></svg></span>
+            </span>
+            <span class="value-short">Driveways, patios, siding, fences, roofs, concrete.</span>
+          </span>
+          <span class="value-face value-back" aria-hidden="true">
+            <span class="value-back-title">Full-Surface Pressure Washing</span>
+            <span class="value-long">We match pressure, temperature, and detergent to each surface — soft washing for siding and roofs, specialized multipurpose surface cleaner equipment for concrete — lifting oil, mold, and years of grime without damaging what's underneath.</span>
+          </span>
+        </span>
+      </button>
+
+      <button class="value-card reveal" type="button" aria-expanded="false">
+        <span class="value-inner">
+          <span class="value-face value-front" aria-hidden="false">
+            <span class="value-head">
+              <span class="value-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M12 3v18M4 12h16"/></svg></span>
+              <span class="value-title">Streak-Free Window Cleaning</span>
+              <span class="value-flip-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36M21 3v6h-6"/></svg></span>
+            </span>
+            <span class="value-short">Interior and exterior, ground floor to multi-story.</span>
+          </span>
+          <span class="value-face value-back" aria-hidden="true">
+            <span class="value-back-title">Streak-Free Window Cleaning</span>
+            <span class="value-long">Every pane — plus screens, tracks, and sills. Purified-water systems and professional squeegee work leave glass that stays cleaner longer, with no streaks, no residue, and no drips down your frames.</span>
+          </span>
+        </span>
+      </button>
+
+      <button class="value-card reveal" type="button" aria-expanded="false">
+        <span class="value-inner">
+          <span class="value-face value-front" aria-hidden="false">
+            <span class="value-head">
+              <span class="value-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
+              <span class="value-title">Licensed, Insured &amp; Guaranteed</span>
+              <span class="value-flip-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36M21 3v6h-6"/></svg></span>
+            </span>
+            <span class="value-short">Fully covered — and we stand behind every job.</span>
+          </span>
+          <span class="value-face value-back" aria-hidden="true">
+            <span class="value-back-title">Licensed, Insured &amp; Guaranteed</span>
+            <span class="value-long">Bay Wash carries full liability coverage on every project, and every clean is backed by our satisfaction guarantee: if a spot isn't right, we come back and make it right at no charge. Simple as that.</span>
+          </span>
+        </span>
+      </button>
+
+      <button class="value-card reveal" type="button" aria-expanded="false">
+        <span class="value-inner">
+          <span class="value-face value-front" aria-hidden="false">
+            <span class="value-head">
+              <span class="value-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></span>
+              <span class="value-title">Eco-Friendly Methods</span>
+              <span class="value-flip-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36M21 3v6h-6"/></svg></span>
+            </span>
+            <span class="value-short">Sustainable cleaners and specialized surface equipment.</span>
+          </span>
+          <span class="value-face value-back" aria-hidden="true">
+            <span class="value-back-title">Eco-Friendly Methods</span>
+            <span class="value-long">We pair sustainable, biodegradable cleaning solutions with specialized multipurpose surface cleaner equipment — the right chemistry and the right tool for every surface. Low-runoff, tough on grime, and easy on your landscaping and the Bay.</span>
+          </span>
+        </span>
+      </button>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRICING — centered band ============ -->
+<section class="pricing" id="pricing">
+  <svg class="wave-top" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,30 C240,62 520,4 760,22 C1000,40 1240,62 1440,24 L1440,0 L0,0 Z" fill="#FFFFFF"/>
+  </svg>
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Pricing</span>
+      <h2>Transparent, Honest Pricing</h2>
+      <svg class="squiggle" viewBox="0 0 80 20" aria-hidden="true"><path d="M3 12 C11 5 19 5 27 12 C35 19 43 19 51 12 C59 5 67 5 75 12"/></svg>
+      <p>We price to standard California market rates — no games, no hidden fees, no surprise line items.</p>
+    </div>
+    <div class="rate-cards reveal">
+      <div class="rate-card">
+        <div class="rate-label">Pressure Washing</div>
+        <div class="rate">$0.10–$0.50 <span>/ sq ft</span></div>
+        <div class="rate-unit">Driveways, patios, siding &amp; more</div>
+      </div>
+      <div class="rate-card">
+        <div class="rate-label">Window Cleaning</div>
+        <div class="rate">$4–$8 <span>/ window</span></div>
+        <div class="rate-unit">Interior &amp; exterior, screens included</div>
+      </div>
+    </div>
+    <p class="pricing-fineprint reveal">Final pricing varies by property size, surface condition, and scope of work. Every job starts with a free, no-obligation quote — most delivered within one business day.</p>
+    <a class="btn btn-primary reveal" href="#quote">Get Your Free Quote</a>
+  </div>
+  <svg class="wave-bottom" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,40 C240,70 480,5 720,25 C960,45 1200,70 1440,30 L1440,70 L0,70 Z" fill="#F2F7FB"/>
+  </svg>
+</section>
+
+<!-- ============ SERVICES — residential & commercial ============ -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Our Services</span>
+      <h2>One Crew. Every Property Type.</h2>
+      <svg class="squiggle" viewBox="0 0 80 20" aria-hidden="true"><path d="M3 12 C11 5 19 5 27 12 C35 19 43 19 51 12 C59 5 67 5 75 12"/></svg>
+      <p>The same professional equipment, process, and standard of clean — tailored to how homes and businesses actually get dirty.</p>
+    </div>
+
+    <div class="tabs reveal" role="tablist" aria-label="Choose property type">
+      <button class="tab-btn" id="tab-res" role="tab" aria-selected="true" aria-controls="panel-res">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 3l9 8M5 10v10h14V10"/></svg>
+        Residential
+      </button>
+      <button class="tab-btn" id="tab-com" role="tab" aria-selected="false" aria-controls="panel-com">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v14M9 9h2m2 0h2M9 13h2m2 0h2M9 21v-4h6v4"/></svg>
+        Commercial
+      </button>
+    </div>
+
+    <!-- Residential panel -->
+    <div id="panel-res" role="tabpanel" aria-labelledby="tab-res">
+      <p class="service-tagline reveal">Your home is your biggest investment. We keep the outside looking as good as you keep the inside.</p>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="value-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 3l9 8M5 10v10h14V10"/></svg></div>
+          <h3>Home Pressure Washing</h3>
+          <p>Driveways, walkways, patios, pool decks, fences, and siding. We strip away oil stains, mold, and mildew and bring your curb appeal back — perfect before a sale, after a wet winter, or whenever your exterior needs a reset.</p>
+          <a href="#quote">Get a Quote →</a>
+        </div>
+        <div class="service-card reveal">
+          <div class="value-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M12 3v18M4 12h16M7 7l2 2"/></svg></div>
+          <h3>Residential Window Cleaning</h3>
+          <p>Streak-free glass inside and out, with screens, tracks, and sills included. More natural light, clearer views, and a noticeably brighter home the moment we pack up.</p>
+          <a href="#quote">Get a Quote →</a>
+        </div>
+        <div class="service-card reveal">
+          <div class="value-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 7.7l5.4-.8L12 2z"/></svg></div>
+          <h3>Whole-Home Exterior Refresh</h3>
+          <p>Bundle pressure washing and window cleaning in one visit for a complete exterior reset. Our most popular option for listings, holidays, and spring cleaning — and the best value per visit.</p>
+          <a href="#quote">Get a Quote →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Commercial panel -->
+    <div id="panel-com" role="tabpanel" aria-labelledby="tab-com" hidden>
+      <p class="service-tagline reveal">Your property is your first impression. We make sure it's working for you, not against you.</p>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="value-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v14M9 9h2m2 0h2M9 13h2m2 0h2M9 21v-4h6v4"/></svg></div>
+          <h3>Storefront &amp; Facade Washing</h3>
+          <p>Sidewalks, entryways, parking lots, dumpster pads, and building facades — plus graffiti removal. Clean exteriors drive foot traffic; we keep yours spotless so customers keep walking in.</p>
+          <a href="#quote">Get a Quote →</a>
+        </div>
+        <div class="service-card reveal">
+          <div class="value-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 21V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17M6 21h12M3 21h18M10 7h4M10 11h4M10 15h4"/></svg></div>
+          <h3>Commercial Window Cleaning</h3>
+          <p>Multi-story capable and scheduled around your business hours. Routine contracts available for offices, retail, restaurants, and medical buildings — clean glass, zero disruption.</p>
+          <a href="#quote">Get a Quote →</a>
+        </div>
+        <div class="service-card reveal">
+          <div class="value-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+          <h3>Property Manager Programs</h3>
+          <p>Scheduled exterior maintenance for HOAs, apartment communities, and commercial portfolios. One point of contact, consistent results across every property, and simple consolidated invoicing.</p>
+          <a href="#quote">Get a Quote →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="plan-banner reveal">
+      <div class="value-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 9h18M9.5 15.5 11 17l3.5-3.5"/></svg></div>
+      <div style="flex:1">
+        <h3>Recurring Maintenance Plans — Residential &amp; Commercial</h3>
+        <p>Monthly, quarterly, or seasonal scheduling. Set it once and your property stays spotless year-round, with priority booking and preferred rates for plan members.</p>
+      </div>
+      <a class="btn btn-navy btn-sm" href="#quote">Start a Plan</a>
+    </div>
+  </div>
+</section>
+
+<div class="wave-sep" style="--from:#F2F7FB;--to:#FFFFFF" aria-hidden="true">
+  <svg viewBox="0 0 1440 70" preserveAspectRatio="none"><path d="M0,40 C240,70 480,5 720,25 C960,45 1200,70 1440,30 L1440,70 L0,70 Z"/></svg>
+</div>
+
+
+<!-- ============ RECENT WORK ============ -->
+<section class="work" id="work">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Recent Work</span>
+      <h2>Real Jobs. Real Results.</h2>
+      <svg class="squiggle" viewBox="0 0 80 20" aria-hidden="true"><path d="M3 12 C11 5 19 5 27 12 C35 19 43 19 51 12 C59 5 67 5 75 12"/></svg>
+      <p>Straight from our crew — no stock photos, no staging.</p>
+    </div>
+    <div class="work-grid">
+      <figure class="work-card reveal">
+        <video class="work-media" controls muted loop playsinline preload="metadata" poster="assets/video-poster.jpg">
+          <source src="assets/work-video.mp4" type="video/mp4">
+        </video>
+        <figcaption>Our crew at work — surface cleaning in action</figcaption>
+      </figure>
+      <figure class="work-card reveal">
+        <img class="work-media" src="assets/before-after-siding.jpg" loading="lazy" alt="Side-by-side before and after of white vinyl siding: green algae buildup on the left, spotless white siding on the right after a Bay Wash soft wash">
+        <figcaption>Vinyl siding — before &amp; after soft wash</figcaption>
+      </figure>
+      <figure class="work-card reveal">
+        <img class="work-media" src="assets/job-photo.jpg" loading="lazy" alt="Two-story home exterior during a Bay Wash whole-home exterior clean">
+        <figcaption>Whole-home exterior refresh</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<div class="wave-sep flip" style="--from:#FFFFFF;--to:#F2F7FB" aria-hidden="true">
+  <svg viewBox="0 0 1440 70" preserveAspectRatio="none"><path d="M0,40 C240,70 480,5 720,25 C960,45 1200,70 1440,30 L1440,70 L0,70 Z"/></svg>
+</div>
+
+<!-- ============ TEAM ============ -->
+<section class="team" id="team">
+  <div class="wrap team-grid">
+    <div class="team-story reveal">
+      <span class="eyebrow">Meet the Team</span>
+      <h2>Built by People Who Know the Work</h2>
+      <svg class="squiggle left" viewBox="0 0 80 20" aria-hidden="true"><path d="M3 12 C11 5 19 5 27 12 C35 19 43 19 51 12 C59 5 67 5 75 12"/></svg>
+      <p>Bay Wash was founded by two South Bay locals who spent 4 years building and running Coast Pressure Washing — a pressure washing company they started together from the ground up.</p>
+      <p>After years on the job mastering the equipment, the chemistry, and what it actually takes to make a property look its best, they launched Bay Wash to raise the bar on quality and reliability in the South Bay exterior cleaning market.</p>
+      <p>When you hire Bay Wash, you're hiring people who have done this work themselves — not a franchise, not a call center.</p>
+      <div class="team-stat">
+        <div><strong>4+</strong><span>Years in the industry</span></div>
+        <div><strong>2</strong><span>Owner-operators on every job</span></div>
+        <div><strong>100%</strong><span>Satisfaction guaranteed</span></div>
+      </div>
+    </div>
+    <div class="founders reveal">
+      <div class="founder-card">
+        <div class="avatar" aria-hidden="true">JD</div>
+        <div>
+          <h3>Joel Drummond — Founder &amp; Co-Owner</h3>
+          <p>Co-founded Coast Pressure Washing · 4 years of hands-on exterior cleaning experience across the South Bay. Background in commercial and residential electrical services. Covers scheduling, communication, and operations for residential jobs.</p>
+        </div>
+      </div>
+      <div class="founder-card">
+        <div class="avatar" aria-hidden="true">JS</div>
+        <div>
+          <h3>Jack Stone — Founder &amp; Co-Owner</h3>
+          <p>Co-founded Coast Pressure Washing · 4 years of hands-on exterior cleaning experience across the South Bay and Charleston, South Carolina. Leads business operations, commercial accounts, scheduling, and quality control on every project, with a focus on commercial jobs.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wave-sep" style="--from:#F2F7FB;--to:#FFFFFF" aria-hidden="true">
+  <svg viewBox="0 0 1440 70" preserveAspectRatio="none"><path d="M0,40 C240,70 480,5 720,25 C960,45 1200,70 1440,30 L1440,70 L0,70 Z"/></svg>
+</div>
+
+<!-- ============ SERVICE AREA ============ -->
+<section class="areas" id="areas">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Where We Work</span>
+      <h2>Serving the South Bay Area</h2>
+      <svg class="squiggle" viewBox="0 0 80 20" aria-hidden="true"><path d="M3 12 C11 5 19 5 27 12 C35 19 43 19 51 12 C59 5 67 5 75 12"/></svg>
+      <p>Pressure washing and window cleaning across Santa Clara County and the greater South Bay.</p>
+    </div>
+    <div class="city-badges reveal">
+      <span class="city">San Jose</span>
+      <span class="city">Santa Clara</span>
+      <span class="city">Sunnyvale</span>
+      <span class="city">Cupertino</span>
+      <span class="city">Campbell</span>
+      <span class="city">Los Gatos</span>
+      <span class="city">Saratoga</span>
+      <span class="city">Milpitas</span>
+      <span class="city">Mountain View</span>
+      <span class="city">Los Altos</span>
+    </div>
+    <p class="areas-note reveal">Not sure if we cover your area? <a href="tel:+14084556504">Give us a call</a> — odds are we do.</p>
+  </div>
+</section>
+
+<div class="wave-sep flip" style="--from:#FFFFFF;--to:#F2F7FB" aria-hidden="true">
+  <svg viewBox="0 0 1440 70" preserveAspectRatio="none"><path d="M0,40 C240,70 480,5 720,25 C960,45 1200,70 1440,30 L1440,70 L0,70 Z"/></svg>
+</div>
+
+<!-- ============ FAQ ============ -->
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">FAQ</span>
+      <h2>Questions, Answered</h2>
+      <svg class="squiggle" viewBox="0 0 80 20" aria-hidden="true"><path d="M3 12 C11 5 19 5 27 12 C35 19 43 19 51 12 C59 5 67 5 75 12"/></svg>
+      <p>The things people usually want to know before they book.</p>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item reveal">
+        <summary>Do I need to be home during the service? <span class="faq-chev"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></summary>
+        <p class="faq-a">Not for exterior work. As long as we can access the areas being cleaned and an outdoor water spigot, you can go about your day. We confirm everything by text before we start and send photos when the job is done.</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary>How long does a typical job take? <span class="faq-chev"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></summary>
+        <p class="faq-a">Most residential jobs take 1–3 hours depending on size and scope. A whole-home exterior refresh usually runs a half day. Commercial timelines vary — we scope them in your quote and schedule around your business hours.</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary>What about my plants and pets? <span class="faq-chev"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></summary>
+        <p class="faq-a">We pre-rinse and cover landscaping near work areas, use biodegradable low-runoff solutions, and rinse everything down when we finish. Keep pets indoors while we work and everything stays safe.</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary>Do you bring your own water? <span class="faq-chev"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></summary>
+        <p class="faq-a">For most residential jobs we use your outdoor spigot — a full service typically uses only a few dollars' worth of water. For commercial sites or properties without water access, we can arrange to bring our own supply.</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary>How much will it cost? <span class="faq-chev"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></summary>
+        <p class="faq-a">Pressure washing typically runs $0.10–$0.50 per square foot and window cleaning $4–$8 per window, at standard California market rates. Every job is quoted free upfront based on size, condition, and scope — no surprises on the invoice.</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary>Are you licensed and insured? <span class="faq-chev"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></summary>
+        <p class="faq-a">Yes — Bay Wash is fully licensed and carries liability coverage on every project, and every job is backed by our satisfaction guarantee.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<div class="wave-sep" style="--from:#F2F7FB;--to:#FFFFFF" aria-hidden="true">
+  <svg viewBox="0 0 1440 70" preserveAspectRatio="none"><path d="M0,40 C240,70 480,5 720,25 C960,45 1200,70 1440,30 L1440,70 L0,70 Z"/></svg>
+</div>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="how" id="how">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">How It Works</span>
+      <h2>Three Steps to Spotless</h2>
+      <svg class="squiggle" viewBox="0 0 80 20" aria-hidden="true"><path d="M3 12 C11 5 19 5 27 12 C35 19 43 19 51 12 C59 5 67 5 75 12"/></svg>
+      <p>No site visits required to get a number. No phone tag.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <div class="step-num">1</div>
+        <h3>Request a Quote</h3>
+        <p>Fill out the 60-second form or give us a call. We come back within one business day with a clear, itemized number.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-num">2</div>
+        <h3>Pick a Time</h3>
+        <p>Choose a slot that works — mornings, weekends, or around your business hours. We confirm everything by text.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-num">3</div>
+        <h3>We Handle the Rest</h3>
+        <p>Our crew shows up on time, does the work right, and sends you photos of the finished job. Satisfaction guaranteed.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRUST + QUOTE ============ -->
+<section class="quote-section" id="quote">
+  <svg class="wave-top" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,30 C240,62 520,4 760,22 C1000,40 1240,62 1440,24 L1440,0 L0,0 Z" fill="#FFFFFF"/>
+  </svg>
+  <div class="wrap">
+    <div class="trust-bar reveal">
+      <span class="trust-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>Licensed &amp; Insured</span>
+      <span class="trust-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>4+ Years Experience</span>
+      <span class="trust-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15h6M9 11h2"/></svg>Free Quotes</span>
+      <span class="trust-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>Satisfaction Guaranteed</span>
+    </div>
+
+    <div class="quote-grid">
+      <div class="quote-copy reveal">
+        <h2>Ready for a Cleaner Property?</h2>
+      <svg class="squiggle left" viewBox="0 0 80 20" aria-hidden="true"><path d="M3 12 C11 5 19 5 27 12 C35 19 43 19 51 12 C59 5 67 5 75 12"/></svg>
+        <p>Tell us a little about the job and we'll get back to you within one business day with a free, no-obligation quote.</p>
+        <a class="nav-phone" href="tel:+14084556504">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg>
+          (408) 455-6504
+        </a>
+      </div>
+
+      <form id="quoteForm" class="reveal" name="quote" method="POST" novalidate>
+        <input type="hidden" name="form-name" value="quote" />
+        <p style="display:none"><label>Don't fill this out: <input name="bot-field" /></label></p>
+        <div class="field">
+          <label for="f-name">Name</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required placeholder="Jane Smith" />
+        </div>
+        <div class="field">
+          <label for="f-phone">Phone</label>
+          <input id="f-phone" name="phone" type="tel" autocomplete="tel" required placeholder="(408) 555-0000" />
+        </div>
+        <div class="field full">
+          <label for="f-email">Email</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required placeholder="jane@email.com" />
+        </div>
+        <div class="field">
+          <label for="f-service">Service Type</label>
+          <select id="f-service" name="service" required>
+            <option value="" selected disabled>Select a service</option>
+            <option>Pressure Washing</option>
+            <option>Window Cleaning</option>
+            <option>Both</option>
+            <option>Recurring Maintenance Plan</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-property">Property Type</label>
+          <select id="f-property" name="property" required>
+            <option value="" selected disabled>Select property type</option>
+            <option>Residential</option>
+            <option>Commercial</option>
+          </select>
+        </div>
+        <div class="field full">
+          <label for="f-zip">Zip Code</label>
+          <input id="f-zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" required placeholder="95126" />
+        </div>
+        <button class="btn btn-primary" type="submit">Request My Free Quote</button>
+        <p class="form-fineprint">No spam, no pressure (except the good kind). We'll only use this to send your quote.</p>
+        <div class="form-error">
+          Hmm, that didn't go through. Call us at <a href="tel:+14084556504">(408) 455-6504</a> or email <a href="mailto:mediajackstone@gmail.com">mediajackstone@gmail.com</a> and we'll get you a quote.
+        </div>
+        <div class="form-success">
+          <h3>Request received ✓</h3>
+          <p>Thanks! We'll be in touch within one business day with your free quote.</p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a class="wordmark" href="#top">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 2.7C12 2.7 5.5 10 5.5 14.5a6.5 6.5 0 0 0 13 0C18.5 10 12 2.7 12 2.7Z" fill="#1FA2E0"/>
+            <path d="M9 15.2a3.2 3.2 0 0 0 3 3" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          BAY WASH
+        </a>
+        <p>Professional pressure washing and window cleaning for residential and commercial properties in San Jose and across the South Bay Area.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#work">Our Work</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#quote">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="tel:+14084556504">(408) 455-6504</a></li>
+          <li><a href="mailto:mediajackstone@gmail.com">mediajackstone@gmail.com</a></li>
+          <li>Serving San Jose &amp; the South Bay</li>
+          <!-- Update this href to your real Yelp business page once it's live -->
+          <li><a href="https://www.yelp.com/biz/bay-wash-san-jose" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:7px;color:#43B7EC;font-weight:700">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#43B7EC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>
+            Find us on Yelp</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© <span id="year"></span> Bay Wash. All rights reserved.</span>
+      <span>Licensed &amp; insured · Free quotes · South Bay Area, CA</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ STICKY MOBILE CTA ============ -->
+<div class="mobile-cta" role="region" aria-label="Quick contact">
+  <a class="btn btn-navy" href="tel:+14084556504">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg>
+    Call
+  </a>
+  <a class="btn btn-primary" href="#quote">Free Quote</a>
+</div>
+
+<script>
+  // Mobile menu
+  const nav = document.getElementById('nav');
+  const toggle = document.getElementById('menuToggle');
+  toggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  });
+  nav.querySelectorAll('.nav-links a').forEach(a =>
+    a.addEventListener('click', () => nav.classList.remove('open'))
+  );
+
+  // Before/after slider
+  const ba = document.getElementById('ba');
+  const range = document.getElementById('baRange');
+  range.addEventListener('input', () => {
+    ba.style.setProperty('--pos', range.value + '%');
+  });
+
+  // Value cards — two-sided flip cards (fixed footprint, the grid never shifts)
+  const vCards = document.querySelectorAll('.value-card');
+  function setCardState(card, open){
+    card.classList.toggle('open', open);
+    card.setAttribute('aria-expanded', open);
+    card.querySelector('.value-front').setAttribute('aria-hidden', open);
+    card.querySelector('.value-back').setAttribute('aria-hidden', !open);
+  }
+  function closeAllValueCards(){ vCards.forEach(c => setCardState(c, false)); }
+  vCards.forEach(card => {
+    card.addEventListener('click', () => {
+      const wasOpen = card.classList.contains('open');
+      closeAllValueCards();
+      if (!wasOpen) setCardState(card, true);
+    });
+  });
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('.value-card')) closeAllValueCards();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeAllValueCards();
+  });
+
+  // Residential / Commercial tabs
+  const tabRes = document.getElementById('tab-res');
+  const tabCom = document.getElementById('tab-com');
+  const panelRes = document.getElementById('panel-res');
+  const panelCom = document.getElementById('panel-com');
+  function selectTab(active, inactive, showPanel, hidePanel){
+    active.setAttribute('aria-selected','true');
+    inactive.setAttribute('aria-selected','false');
+    showPanel.hidden = false;
+    hidePanel.hidden = true;
+    showPanel.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
+  }
+  tabRes.addEventListener('click', () => selectTab(tabRes, tabCom, panelRes, panelCom));
+  tabCom.addEventListener('click', () => selectTab(tabCom, tabRes, panelCom, panelRes));
+  [tabRes, tabCom].forEach(btn => btn.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+      const other = btn === tabRes ? tabCom : tabRes;
+      other.click(); other.focus();
+    }
+  }));
+
+  // Quote form — submits to Stone AIO CRM
+  const STONE_AIO_WEBHOOK = 'https://stoneaio.onrender.com/f/30a7745c-c091-4719-8cfb-97a89e41b101';
+
+  document.getElementById('quoteForm').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const form = e.target;
+    form.classList.remove('error');
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+
+    const data = Object.fromEntries(new FormData(form));
+    const nameParts = (data.name || '').trim().split(/\s+/);
+    const firstName = nameParts[0] || 'Unknown';
+    const lastName  = nameParts.slice(1).join(' ') || '';
+
+    const btn = form.querySelector('button[type=submit]');
+    const origText = btn.textContent;
+    btn.disabled = true;
+    btn.textContent = 'Sending\u2026';
+
+    try {
+      const res = await fetch(STONE_AIO_WEBHOOK, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'bypass-tunnel-reminder': 'true' },
+        body: JSON.stringify({
+          firstName,
+          lastName,
+          email: data.email || null,
+          phone: data.phone || null,
+          notes: `Service: ${data.service || 'N/A'} | Property: ${data.property || 'N/A'} | Zip: ${data.zip || 'N/A'}`
+        })
+      });
+      if (!res.ok) throw new Error('status ' + res.status);
+      form.classList.add('sent');
+    } catch (err) {
+      console.error('[Bay Wash form]', err);
+      form.classList.add('error');
+      btn.disabled = false;
+      btn.textContent = origText;
+    }
+  });
+
+  // Footer year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Scroll reveal
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  } else {
+    document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
+  }
+</script>
 </body>
 </html>
