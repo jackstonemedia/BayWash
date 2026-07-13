@@ -48,6 +48,7 @@ const Hero: React.FC = () => {
                 variant="primary"
                 icon
                 className="w-full flex-1 rounded-md px-8 py-4 text-lg font-bold justify-center"
+                onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
             >
                 Start your free quote
             </Button>

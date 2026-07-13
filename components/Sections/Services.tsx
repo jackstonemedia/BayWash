@@ -49,9 +49,19 @@ const Services: React.FC = () => {
                 ))}
               </div>
               
-              <div className="flex gap-4">
-                <Button variant="secondary" className="flex-1 text-lg py-4 px-2 bg-slate-900 hover:bg-slate-800" to="/#contact">Get Home Quote</Button>
-                <Button variant="outline" className="flex-1 text-lg py-4 border border-slate-300 text-slate-700 hover:bg-slate-50 hover:text-slate-900 px-2" to="/residential">Learn More</Button>
+              <div className="flex flex-row gap-3">
+                <button
+                  onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+                  className="flex-1 min-w-0 text-base lg:text-lg py-3 px-3 bg-slate-900 hover:bg-slate-800 text-white font-bold rounded-md transition-colors whitespace-nowrap"
+                >
+                  Get Home Quote
+                </button>
+                <a
+                  href="/residential"
+                  className="flex-1 min-w-0 text-base lg:text-lg py-3 px-3 border-2 border-slate-300 text-slate-700 hover:bg-slate-50 font-bold rounded-md transition-colors text-center whitespace-nowrap"
+                >
+                  Learn More
+                </a>
               </div>
             </div>
           </motion.div>
@@ -85,9 +95,19 @@ const Services: React.FC = () => {
                 ))}
               </div>
               
-              <div className="flex gap-4">
-                <Button variant="primary" className="flex-1 text-lg py-4 px-2" to="/#contact">Get Business Quote</Button>
-                <Button variant="outline" className="flex-1 text-lg py-4 border-slate-700 text-slate-300 hover:bg-slate-800 px-2" to="/commercial">Learn More</Button>
+              <div className="flex flex-row gap-3">
+                <button
+                  onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+                  className="flex-1 min-w-0 text-base lg:text-lg py-3 px-3 bg-blue-600 hover:bg-blue-500 text-white font-bold rounded-md transition-colors whitespace-nowrap"
+                >
+                  Get Business Quote
+                </button>
+                <a
+                  href="/commercial"
+                  className="flex-1 min-w-0 text-base lg:text-lg py-3 px-3 border-2 border-slate-600 text-slate-300 hover:bg-slate-800 font-bold rounded-md transition-colors text-center whitespace-nowrap"
+                >
+                  Learn More
+                </a>
               </div>
             </div>
           </motion.div>

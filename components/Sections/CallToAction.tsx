@@ -20,18 +20,18 @@ const CallToAction: React.FC = () => {
           </p>
           
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 max-w-2xl mx-auto">
-            <Button 
-                variant="secondary" 
-                className="w-full flex-1 text-base md:text-lg py-4 border-slate-900"
+            <button 
+                onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+                className="w-full sm:flex-1 text-base md:text-lg py-4 px-8 bg-slate-900 hover:bg-slate-800 text-white font-bold rounded-md transition-colors"
             >
               Get Free Quote
-            </Button>
-            <Button 
-                variant="primary" 
-                className="w-full flex-1 text-base md:text-lg py-4 border border-slate-300 shadow-sm"
+            </button>
+            <a 
+                href="tel:+14084556504"
+                className="w-full sm:flex-1 text-base md:text-lg py-4 px-8 bg-blue-600 hover:bg-blue-500 text-white font-bold rounded-md transition-colors text-center"
             >
-              (555) 123-4567
-            </Button>
+              (408) 455-6504
+            </a>
           </div>
         </motion.div>
       </div>
