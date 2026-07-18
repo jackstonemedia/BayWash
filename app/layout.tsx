@@ -7,6 +7,9 @@ import './globals.css';
 export const metadata: Metadata = {
   title: 'Pressure Washing & Exterior Cleaning in San Jose, CA | BayWash Exterior',
   description: 'Professional house washing, roof cleaning, and driveway pressure washing in San Jose, Santa Clara & the South Bay. Free quotes, eco-friendly methods, licensed & insured.',
+  verification: {
+    google: '8FUVzRSCEscDhmbliuG3hVSdYlLa2nHIed4v4alKUM0',
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
