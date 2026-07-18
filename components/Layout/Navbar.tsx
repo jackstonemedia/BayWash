@@ -1,37 +1,97 @@
-import React from 'react';
-import { motion } from 'framer-motion';
+import React, { useState } from 'react';
+import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
+import { Menu, X } from 'lucide-react';
+
+const navLinks = [
+  { to: '/', label: 'Home' },
+  { to: '/portfolio', label: 'Portfolio' },
+  { to: '/residential', label: 'Residential' },
+  { to: '/commercial', label: 'Commercial' },
+];
 
 const Navbar: React.FC = () => {
+  const [mobileOpen, setMobileOpen] = useState(false);
+
   return (
     <motion.nav
       initial={{ y: -100 }}
       animate={{ y: 0 }}
-      className="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-white/95 backdrop-blur-sm shadow-sm border-b border-slate-200 h-16"
+      className="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm shadow-sm border-b border-slate-200"
     >
-      <div className="max-w-7xl mx-auto px-6 h-full flex items-center justify-between">
-        <Link to="/" className="flex items-center h-full py-2">
-          <img src="https://res.cloudinary.com/dbdrkehcp/image/upload/v1783603884/image1_boldb2.png" alt="Logo" className="h-full w-auto object-contain" />
+      {/* ── Main bar ─────────────────────────────────────────── */}
+      <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+
+        {/* Logo — left edge */}
+        <Link to="/" className="flex items-center h-full py-2 shrink-0">
+          <img
+            src="https://res.cloudinary.com/dbdrkehcp/image/upload/v1783603884/image1_boldb2.png"
+            alt="BayWash Logo"
+            className="h-full w-auto object-contain"
+          />
         </Link>
 
+        {/* Desktop nav — right edge */}
         <div className="hidden md:flex items-center gap-8">
-          <Link to="/" className="text-sm font-bold text-slate-700 hover:text-blue-600 transition-colors uppercase tracking-wide">
-            Home
-          </Link>
-          <Link to="/portfolio" className="text-sm font-bold text-slate-700 hover:text-blue-600 transition-colors uppercase tracking-wide">
-            Portfolio
-          </Link>
-                    <Link to="/residential" className="text-sm font-bold text-slate-700 hover:text-blue-600 transition-colors uppercase tracking-wide">
-            Residential
-          </Link>
-          <Link to="/commercial" className="text-sm font-bold text-slate-700 hover:text-blue-600 transition-colors uppercase tracking-wide">
-            Commercial
-          </Link>
-          <a href="tel:555-123-4567" className="text-sm font-bold text-white bg-slate-900 px-5 py-2.5 rounded-md hover:bg-slate-800 transition-colors uppercase tracking-wide">
+          {navLinks.map(({ to, label }) => (
+            <Link
+              key={to}
+              to={to}
+              className="text-sm font-bold text-slate-700 hover:text-blue-600 transition-colors uppercase tracking-wide"
+            >
+              {label}
+            </Link>
+          ))}
+          <a
+            href="tel:+14084556504"
+            className="text-sm font-bold text-white bg-slate-900 px-5 py-2.5 rounded-md hover:bg-slate-800 transition-colors uppercase tracking-wide"
+          >
             Call Us
           </a>
         </div>
+
+        {/* Mobile hamburger — right edge */}
+        <button
+          onClick={() => setMobileOpen((o) => !o)}
+          className="md:hidden p-2 rounded-md text-slate-700 hover:bg-slate-100 transition-colors"
+          aria-label={mobileOpen ? 'Close menu' : 'Open menu'}
+        >
+          {mobileOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+        </button>
       </div>
+
+      {/* ── Mobile dropdown ───────────────────────────────────── */}
+      <AnimatePresence>
+        {mobileOpen && (
+          <motion.div
+            initial={{ opacity: 0, height: 0 }}
+            animate={{ opacity: 1, height: 'auto' }}
+            exit={{ opacity: 0, height: 0 }}
+            transition={{ duration: 0.2, ease: 'easeInOut' }}
+            className="md:hidden overflow-hidden border-t border-slate-200 bg-white"
+          >
+            <div className="flex flex-col px-6 py-4 gap-1">
+              {navLinks.map(({ to, label }) => (
+                <Link
+                  key={to}
+                  to={to}
+                  onClick={() => setMobileOpen(false)}
+                  className="text-sm font-bold text-slate-700 hover:text-blue-600 py-3 border-b border-slate-100 last:border-none uppercase tracking-wide transition-colors"
+                >
+                  {label}
+                </Link>
+              ))}
+              <a
+                href="tel:+14084556504"
+                onClick={() => setMobileOpen(false)}
+                className="mt-3 text-center text-sm font-bold text-white bg-slate-900 px-5 py-3 rounded-md hover:bg-slate-800 transition-colors uppercase tracking-wide"
+              >
+                Call Us — (408) 455-6504
+              </a>
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </motion.nav>
   );
 };
