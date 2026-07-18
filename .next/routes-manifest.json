@@ -1,1 +1,161 @@
-{"version":3,"caseSensitive":false,"basePath":"","rewrites":{"beforeFiles":[],"afterFiles":[],"fallback":[]},"redirects":[{"source":"/:path+/","destination":"/:path+","permanent":true,"internal":true,"regex":"^(?:\\/((?:[^\\/]+?)(?:\\/(?:[^\\/]+?))*))\\/$"}],"headers":[]}
+{
+  "version": 3,
+  "pages404": true,
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/blog",
+      "regex": "^/blog(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/blog(?:/)?$"
+    },
+    {
+      "page": "/blog/before-after-showcase",
+      "regex": "^/blog/before\\-after\\-showcase(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/blog/before\\-after\\-showcase(?:/)?$"
+    },
+    {
+      "page": "/blog/commercial-pressure-washing",
+      "regex": "^/blog/commercial\\-pressure\\-washing(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/blog/commercial\\-pressure\\-washing(?:/)?$"
+    },
+    {
+      "page": "/blog/commercial-property-maintenance",
+      "regex": "^/blog/commercial\\-property\\-maintenance(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/blog/commercial\\-property\\-maintenance(?:/)?$"
+    },
+    {
+      "page": "/blog/concrete-cleaning",
+      "regex": "^/blog/concrete\\-cleaning(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/blog/concrete\\-cleaning(?:/)?$"
+    },
+    {
+      "page": "/blog/deck-cleaning",
+      "regex": "^/blog/deck\\-cleaning(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/blog/deck\\-cleaning(?:/)?$"
+    },
+    {
+      "page": "/blog/driveway-cleaning",
+      "regex": "^/blog/driveway\\-cleaning(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/blog/driveway\\-cleaning(?:/)?$"
+    },
+    {
+      "page": "/blog/fence-cleaning",
+      "regex": "^/blog/fence\\-cleaning(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/blog/fence\\-cleaning(?:/)?$"
+    },
+    {
+      "page": "/blog/gutter-brightening",
+      "regex": "^/blog/gutter\\-brightening(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/blog/gutter\\-brightening(?:/)?$"
+    },
+    {
+      "page": "/blog/house-washing-san-jose",
+      "regex": "^/blog/house\\-washing\\-san\\-jose(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/blog/house\\-washing\\-san\\-jose(?:/)?$"
+    },
+    {
+      "page": "/blog/roof-cleaning",
+      "regex": "^/blog/roof\\-cleaning(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/blog/roof\\-cleaning(?:/)?$"
+    },
+    {
+      "page": "/blog/seasonal-cleaning-guide",
+      "regex": "^/blog/seasonal\\-cleaning\\-guide(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/blog/seasonal\\-cleaning\\-guide(?:/)?$"
+    },
+    {
+      "page": "/blog/soft-washing-explained",
+      "regex": "^/blog/soft\\-washing\\-explained(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/blog/soft\\-washing\\-explained(?:/)?$"
+    },
+    {
+      "page": "/commercial",
+      "regex": "^/commercial(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/commercial(?:/)?$"
+    },
+    {
+      "page": "/faq",
+      "regex": "^/faq(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/faq(?:/)?$"
+    },
+    {
+      "page": "/locations",
+      "regex": "^/locations(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/locations(?:/)?$"
+    },
+    {
+      "page": "/portfolio",
+      "regex": "^/portfolio(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/portfolio(?:/)?$"
+    },
+    {
+      "page": "/residential",
+      "regex": "^/residential(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/residential(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSuffix": ".prefetch.rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments"
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}

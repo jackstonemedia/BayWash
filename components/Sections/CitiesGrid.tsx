@@ -3,18 +3,18 @@ import Link from 'next/link';
 import { MapPin } from 'lucide-react';
 
 const CITIES = [
-  { label: 'House Washing San Jose', href: '/house-washing-san-jose' },
-  { label: 'Pressure Washing Santa Clara', href: '/pressure-washing-santa-clara' },
-  { label: 'Roof Cleaning Sunnyvale', href: '/roof-cleaning-sunnyvale' },
-  { label: 'House Washing Cupertino', href: '/house-washing-cupertino' },
-  { label: 'Pressure Washing Campbell', href: '/pressure-washing-campbell' },
-  { label: 'Pressure Washing Milpitas', href: '/pressure-washing-milpitas' },
-  { label: 'Pressure Washing Los Gatos', href: '/pressure-washing-los-gatos' },
-  { label: 'Pressure Washing Saratoga', href: '/pressure-washing-saratoga' },
-  { label: 'Pressure Washing Mountain View', href: '/pressure-washing-mountain-view' },
-  { label: 'Pressure Washing Palo Alto', href: '/pressure-washing-palo-alto' },
-  { label: 'Pressure Washing Fremont', href: '/pressure-washing-fremont' },
-  { label: 'Pressure Washing Los Altos', href: '/pressure-washing-los-altos' },
+  { label: 'San Jose', href: '/locations#san-jose' },
+  { label: 'Santa Clara', href: '/locations#santa-clara' },
+  { label: 'Sunnyvale', href: '/locations#sunnyvale' },
+  { label: 'Cupertino', href: '/locations#cupertino' },
+  { label: 'Campbell', href: '/locations#campbell' },
+  { label: 'Milpitas', href: '/locations#milpitas' },
+  { label: 'Los Gatos', href: '/locations#los-gatos' },
+  { label: 'Saratoga', href: '/locations#saratoga' },
+  { label: 'Mountain View', href: '/locations#mountain-view' },
+  { label: 'Palo Alto', href: '/locations#palo-alto' },
+  { label: 'Fremont', href: '/locations#fremont' },
+  { label: 'Los Altos', href: '/locations#los-altos' },
 ];
 
 interface CitiesGridProps {

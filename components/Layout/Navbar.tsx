@@ -18,18 +18,18 @@ const GUIDES = [
 ];
 
 const LOCATIONS = [
-  { label: 'San Jose', href: '/house-washing-san-jose' },
-  { label: 'Santa Clara', href: '/pressure-washing-santa-clara' },
-  { label: 'Sunnyvale', href: '/roof-cleaning-sunnyvale' },
-  { label: 'Cupertino', href: '/house-washing-cupertino' },
-  { label: 'Campbell', href: '/pressure-washing-campbell' },
-  { label: 'Milpitas', href: '/pressure-washing-milpitas' },
-  { label: 'Los Gatos', href: '/pressure-washing-los-gatos' },
-  { label: 'Saratoga', href: '/pressure-washing-saratoga' },
-  { label: 'Mountain View', href: '/pressure-washing-mountain-view' },
-  { label: 'Palo Alto', href: '/pressure-washing-palo-alto' },
-  { label: 'Fremont', href: '/pressure-washing-fremont' },
-  { label: 'Los Altos', href: '/pressure-washing-los-altos' },
+  { label: 'San Jose', href: '/locations#san-jose' },
+  { label: 'Santa Clara', href: '/locations#santa-clara' },
+  { label: 'Sunnyvale', href: '/locations#sunnyvale' },
+  { label: 'Cupertino', href: '/locations#cupertino' },
+  { label: 'Campbell', href: '/locations#campbell' },
+  { label: 'Milpitas', href: '/locations#milpitas' },
+  { label: 'Los Gatos', href: '/locations#los-gatos' },
+  { label: 'Saratoga', href: '/locations#saratoga' },
+  { label: 'Mountain View', href: '/locations#mountain-view' },
+  { label: 'Palo Alto', href: '/locations#palo-alto' },
+  { label: 'Fremont', href: '/locations#fremont' },
+  { label: 'Los Altos', href: '/locations#los-altos' },
 ];
 
 const NAV_TOP = [
@@ -37,6 +37,7 @@ const NAV_TOP = [
   { href: '/residential', label: 'Residential' },
   { href: '/commercial', label: 'Commercial' },
   { href: '/portfolio', label: 'Portfolio' },
+  { href: '/blog', label: 'Blog' },
   { href: '/faq', label: 'FAQ' },
 ];
 
@@ -128,7 +129,6 @@ const Navbar: React.FC = () => {
               {label}
             </Link>
           ))}
-          <DropdownMenu label="Guides" items={GUIDES} />
           <DropdownMenu label="Locations" items={LOCATIONS} />
           <a
             href="tel:+14084556504"
@@ -170,37 +170,7 @@ const Navbar: React.FC = () => {
                 </Link>
               ))}
 
-              {/* Guides section */}
-              <button
-                onClick={() => setMobileSection(mobileSection === 'guides' ? null : 'guides')}
-                className="flex items-center justify-between text-sm font-bold text-slate-700 py-3 border-b border-slate-100 uppercase tracking-wide"
-              >
-                Guides
-                <motion.span animate={{ rotate: mobileSection === 'guides' ? 180 : 0 }}>
-                  <ChevronDown className="w-4 h-4" />
-                </motion.span>
-              </button>
-              <AnimatePresence>
-                {mobileSection === 'guides' && (
-                  <motion.div
-                    initial={{ height: 0, opacity: 0 }}
-                    animate={{ height: 'auto', opacity: 1 }}
-                    exit={{ height: 0, opacity: 0 }}
-                    className="overflow-hidden"
-                  >
-                    {GUIDES.map((item) => (
-                      <Link
-                        key={item.href}
-                        href={item.href}
-                        onClick={() => setMobileOpen(false)}
-                        className="block pl-4 py-2.5 text-sm font-semibold text-slate-600 hover:text-blue-600 border-b border-slate-50"
-                      >
-                        {item.label}
-                      </Link>
-                    ))}
-                  </motion.div>
-                )}
-              </AnimatePresence>
+
 
               {/* Locations section */}
               <button

@@ -1,3 +1,22 @@
 {
-  "/blog/page": "app/blog/page.js"
+  "/_not-found/page": "app/_not-found/page.js",
+  "/commercial/page": "app/commercial/page.js",
+  "/page": "app/page.js",
+  "/portfolio/page": "app/portfolio/page.js",
+  "/residential/page": "app/residential/page.js",
+  "/blog/before-after-showcase/page": "app/blog/before-after-showcase/page.js",
+  "/blog/commercial-property-maintenance/page": "app/blog/commercial-property-maintenance/page.js",
+  "/blog/concrete-cleaning/page": "app/blog/concrete-cleaning/page.js",
+  "/blog/commercial-pressure-washing/page": "app/blog/commercial-pressure-washing/page.js",
+  "/blog/fence-cleaning/page": "app/blog/fence-cleaning/page.js",
+  "/blog/page": "app/blog/page.js",
+  "/blog/gutter-brightening/page": "app/blog/gutter-brightening/page.js",
+  "/blog/deck-cleaning/page": "app/blog/deck-cleaning/page.js",
+  "/blog/driveway-cleaning/page": "app/blog/driveway-cleaning/page.js",
+  "/blog/house-washing-san-jose/page": "app/blog/house-washing-san-jose/page.js",
+  "/blog/seasonal-cleaning-guide/page": "app/blog/seasonal-cleaning-guide/page.js",
+  "/blog/roof-cleaning/page": "app/blog/roof-cleaning/page.js",
+  "/blog/soft-washing-explained/page": "app/blog/soft-washing-explained/page.js",
+  "/locations/page": "app/locations/page.js",
+  "/faq/page": "app/faq/page.js"
 }

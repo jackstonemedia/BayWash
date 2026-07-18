@@ -1,5 +1,6 @@
 import React from 'react';
 import type { Metadata } from 'next';
+import { Home, Droplets, Building2, HelpCircle, FileQuestion, MessageCircleQuestion } from 'lucide-react';
 import FaqAccordion from '../../components/Sections/FaqAccordion';
 import RelatedGuides from '../../components/Sections/RelatedGuides';
 import QuoteForm from '../../components/Sections/QuoteForm';
@@ -11,7 +12,9 @@ export const metadata: Metadata = {
 
 const FAQ_SECTIONS = [
   {
+    id: 'house-washing',
     heading: 'House Washing',
+    icon: Home,
     items: [
       {
         question: 'How often should I have my house washed?',
@@ -56,7 +59,9 @@ const FAQ_SECTIONS = [
     ],
   },
   {
+    id: 'roof-cleaning',
     heading: 'Roof Cleaning',
+    icon: Home, // You can change this to a roof icon if available
     items: [
       {
         question: 'How often should my roof be cleaned?',
@@ -69,7 +74,9 @@ const FAQ_SECTIONS = [
     ],
   },
   {
+    id: 'concrete',
     heading: 'Concrete & Driveways',
+    icon: Droplets,
     items: [
       {
         question: 'Can you remove oil stains from concrete?',
@@ -78,7 +85,9 @@ const FAQ_SECTIONS = [
     ],
   },
   {
+    id: 'commercial',
     heading: 'Commercial Services',
+    icon: Building2,
     items: [
       {
         question: 'Do you clean commercial properties?',
@@ -87,7 +96,9 @@ const FAQ_SECTIONS = [
     ],
   },
   {
+    id: 'general',
     heading: 'General & Pricing',
+    icon: HelpCircle,
     items: [
       {
         question: 'How long do results last?',
@@ -143,37 +154,67 @@ export default function FaqPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
 
-      <div className="min-h-screen bg-white">
+      <div className="min-h-screen bg-slate-50">
         {/* Hero */}
-        <section className="relative bg-slate-900 pt-32 pb-20 px-6 text-center overflow-hidden">
-          <div
-            className="absolute inset-0 opacity-20 bg-cover bg-center"
-            style={{ backgroundImage: 'url(https://res.cloudinary.com/dbdrkehcp/image/upload/v1768542539/When-Is-the-Best-Time-to-Pressure-Wash-Your-House-1024x683_skl9ir.png)' }}
-          />
-          <div className="absolute inset-0 bg-gradient-to-b from-slate-900/80 to-slate-900" />
+        <section className="relative bg-slate-900 pt-32 pb-16 px-6 text-center overflow-hidden">
           <div className="relative z-10 max-w-3xl mx-auto">
-            <span>
+            <div className="inline-flex items-center gap-2 text-blue-400 font-bold uppercase tracking-widest text-sm mb-4">
+              <MessageCircleQuestion className="w-4 h-4" />
               Got Questions?
-            </span>
-            <h1>
+            </div>
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-black text-white mb-6 tracking-tight">
               Frequently Asked Questions
             </h1>
-            <p>
+            <p className="text-lg md:text-xl text-slate-300 leading-relaxed">
               Everything you need to know about professional pressure washing and exterior cleaning in the Bay Area.
             </p>
           </div>
         </section>
 
-        {/* FAQ Sections */}
-        <section className="px-6 py-20 max-w-4xl mx-auto">
-          {FAQ_SECTIONS.map((section, si) => (
-            <div key={si} className="mb-14">
-              <h2 className="text-2xl font-black text-slate-900 uppercase tracking-tight mb-6 pb-3 border-b-2 border-blue-600">
-                {section.heading}
-              </h2>
-              <FaqAccordion items={section.items} />
+        {/* FAQ Content with Sidebar */}
+        <section className="px-6 py-20 max-w-7xl mx-auto relative">
+          <div className="grid lg:grid-cols-12 gap-12 items-start">
+            
+            {/* Sticky Sidebar */}
+            <div className="lg:col-span-4 hidden lg:block sticky top-32">
+              <div className="bg-white rounded-3xl p-8 border border-slate-200 shadow-xl">
+                <h3 className="text-xl font-black text-slate-900 mb-6 uppercase tracking-tight">
+                  Categories
+                </h3>
+                <ul className="space-y-2">
+                  {FAQ_SECTIONS.map((section) => (
+                    <li key={section.id}>
+                      <a 
+                        href={`#${section.id}`}
+                        className="flex items-center gap-3 px-4 py-3 rounded-xl text-slate-600 font-semibold hover:bg-blue-50 hover:text-blue-700 transition-colors"
+                      >
+                        <section.icon className="w-5 h-5 shrink-0" />
+                        {section.heading}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             </div>
-          ))}
+
+            {/* Accordions */}
+            <div className="lg:col-span-8 space-y-16">
+              {FAQ_SECTIONS.map((section) => (
+                <div key={section.id} id={section.id} className="scroll-mt-32">
+                  <div className="flex items-center gap-3 mb-6 pb-4 border-b-2 border-slate-200">
+                    <div className="w-12 h-12 rounded-xl bg-blue-100 flex items-center justify-center text-blue-600">
+                      <section.icon className="w-6 h-6" />
+                    </div>
+                    <h2 className="text-2xl md:text-3xl font-black text-slate-900 uppercase tracking-tight">
+                      {section.heading}
+                    </h2>
+                  </div>
+                  <FaqAccordion items={section.items} />
+                </div>
+              ))}
+            </div>
+
+          </div>
         </section>
 
         {/* Related Guides */}
