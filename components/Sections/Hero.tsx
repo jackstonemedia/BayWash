@@ -29,13 +29,13 @@ const Hero: React.FC = () => {
           className="flex flex-col items-center text-center w-full max-w-[1800px]"
         >
           <h1 className="font-display font-extrabold text-white leading-[1.05] tracking-tight mb-6 w-full text-center uppercase">
-            <span className="block text-5xl md:text-6xl lg:text-[5.5rem] mb-4">
-              Exterior Cleaning
+            <span className="block text-5xl md:text-6xl lg:text-7xl mb-4">
+              Professional Exterior Cleaning Services
             </span>
             <span 
               className="block text-2xl md:text-3xl lg:text-4xl mt-3 text-white/90"
             >
-              That Restore Your Property's Curb Appeal
+              in San Jose, CA
             </span>
           </h1>
 

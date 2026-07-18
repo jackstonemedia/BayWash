@@ -32,7 +32,7 @@ const Services: React.FC = () => {
               <div className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" style={{ backgroundImage: "url('https://res.cloudinary.com/dbdrkehcp/image/upload/v1768542539/When-Is-the-Best-Time-to-Pressure-Wash-Your-House-1024x683_skl9ir.png')" }}></div>
               <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent"></div>
               <div className="absolute bottom-6 left-8 flex items-center">
-                 <h3 className="text-3xl font-black text-white">Residential</h3>
+                 <h2 className="text-3xl font-black text-white">Residential</h2>
               </div>
             </div>
             
@@ -44,7 +44,7 @@ const Services: React.FC = () => {
               <div className="space-y-4 mb-10">
                 {['House Washing', 'Roof Cleaning', 'Driveway & Patio', 'Deck & Fence'].map((item, i) => (
                   <div key={i} className="flex items-center gap-3">
-                    <span className="text-slate-700 font-medium">• {item}</span>
+                    <h3 className="text-slate-700 font-medium m-0 text-base">• {item}</h3>
                   </div>
                 ))}
               </div>
@@ -78,7 +78,7 @@ const Services: React.FC = () => {
               <div className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" style={{ backgroundImage: "url('https://res.cloudinary.com/dbdrkehcp/image/upload/v1783654982/Night-view-of-mixed-use-building-in-San-Jose-1_pb92tj.png')" }}></div>
               <div className="absolute inset-0 bg-gradient-to-t from-slate-900/90 to-transparent"></div>
               <div className="absolute bottom-6 left-8 flex items-center">
-                 <h3 className="text-3xl font-black text-white">Commercial</h3>
+                 <h2 className="text-3xl font-black text-white">Commercial</h2>
               </div>
             </div>
             
@@ -90,7 +90,7 @@ const Services: React.FC = () => {
               <div className="space-y-4 mb-10">
                 {['Storefront Cleaning', 'Parking Lots & Garages', 'Dumpster Pads', 'Multi-Unit Properties'].map((item, i) => (
                   <div key={i} className="flex items-center gap-3">
-                    <span className="text-slate-200 font-medium">• {item}</span>
+                    <h3 className="text-slate-200 font-medium m-0 text-base">• {item}</h3>
                   </div>
                 ))}
               </div>

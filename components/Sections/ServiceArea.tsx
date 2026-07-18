@@ -3,18 +3,18 @@ import { motion } from 'framer-motion';
 import { MapPin } from 'lucide-react';
 
 const locations = [
-  "San Jose",
-  "Santa Clara",
-  "Sunnyvale",
-  "Cupertino",
-  "Milpitas",
-  "Campbell",
-  "Los Gatos",
-  "Mountain View",
-  "Palo Alto",
-  "Fremont",
-  "Saratoga",
-  "Los Altos"
+  { name: "San Jose", desc: "Our primary service area. We specialize in removing tough algae and dirt from San Jose's suburban driveways and tile roofs to restore neighborhood curb appeal." },
+  { name: "Santa Clara", desc: "Protect your tech-hub property with our eco-friendly soft washing. We safely clean siding and solar panels for Santa Clara homes and businesses." },
+  { name: "Sunnyvale", desc: "Keep your Sunnyvale property shining year-round. Our professional pressure washing eliminates moss and mildew from shaded concrete and fences." },
+  { name: "Cupertino", desc: "Premium exterior cleaning for Cupertino estates. We use safe, low-pressure techniques to protect delicate stucco and premium roofing materials." },
+  { name: "Milpitas", desc: "Expert concrete and siding cleaning for Milpitas properties. We remove stubborn dirt and environmental buildup quickly and safely." },
+  { name: "Campbell", desc: "Revitalize your Campbell home's exterior. Our team provides detailed deck, patio, and roof washing to enhance your outdoor living spaces." },
+  { name: "Los Gatos", desc: "Specialized soft washing for Los Gatos homes. We carefully treat historic and high-end properties to safely remove stains without damage." },
+  { name: "Mountain View", desc: "Professional maintenance for Mountain View properties. We offer comprehensive washing for both residential homes and commercial storefronts." },
+  { name: "Palo Alto", desc: "High-quality exterior restoration for Palo Alto. Keep your property pristine with our reliable, insured, and detail-oriented cleaning services." },
+  { name: "Fremont", desc: "Serving the Fremont community with top-tier pressure washing. We tackle large driveways, expansive roofs, and commercial parking areas." },
+  { name: "Saratoga", desc: "Delicate and effective cleaning for Saratoga's beautiful homes. We ensure your property maintains its premium value and immaculate appearance." },
+  { name: "Los Altos", desc: "Trusted exterior washing for Los Altos. We specialize in safe roof cleaning and concrete surface restoration for lasting curb appeal." }
 ];
 
 const ServiceArea: React.FC = () => {
@@ -73,11 +73,14 @@ const ServiceArea: React.FC = () => {
                      <MapPin className="text-blue-500 w-6 h-6" />
                      Areas We Serve
                   </h3>
-                  <div className="grid grid-cols-2 gap-y-4 gap-x-2">
-                    {locations.map((location, index) => (
-                      <div key={index} className="flex items-center gap-2">
-                        <div className="w-1.5 h-1.5 rounded-full bg-blue-500 shrink-0" />
-                        <span className="text-slate-300 font-medium">{location}</span>
+                  <div className="grid grid-cols-1 gap-y-6 max-h-[400px] overflow-y-auto pr-2 scrollbar-hide">
+                    {locations.map((loc, index) => (
+                      <div key={index} className="flex flex-col gap-1">
+                        <div className="flex items-center gap-2">
+                          <div className="w-1.5 h-1.5 rounded-full bg-blue-500 shrink-0" />
+                          <span className="text-slate-200 font-bold text-lg">{loc.name}</span>
+                        </div>
+                        <p className="text-slate-400 text-sm pl-3.5 leading-relaxed">{loc.desc}</p>
                       </div>
                     ))}
                   </div>

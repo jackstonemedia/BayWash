@@ -6,39 +6,47 @@ export const projects = [
   {
     src: "https://res.cloudinary.com/dbdrkehcp/image/upload/v1783650752/image4_ury3nk.jpg",
     type: "image",
+    alt: "Before and after driveway pressure washing in San Jose, CA"
   },
   {
     src: "https://res.cloudinary.com/dbdrkehcp/image/upload/v1783650760/image3_pg6vsy.jpg",
     type: "image",
+    alt: "Concrete walkway exterior cleaning and stain removal in Santa Clara"
   },
   {
     src: "https://res.cloudinary.com/dbdrkehcp/video/upload/v1783651796/Video_1_o7c5fb.mov",
     type: "video",
+    alt: "Video demonstration of soft wash roof cleaning in Sunnyvale"
   },
   {
     src: "https://res.cloudinary.com/dbdrkehcp/image/upload/v1783651807/image1_1_ap276m.jpg",
     type: "image",
+    alt: "Professional house washing for siding in Los Gatos"
   },
   {
     src: "https://res.cloudinary.com/dbdrkehcp/image/upload/v1783653239/image1_2_uqwdxm.jpg",
     type: "image",
+    alt: "Commercial storefront pressure washing in Mountain View"
   },
   {
     src: "https://res.cloudinary.com/dbdrkehcp/image/upload/v1783653244/image0_1_zwfdtf.jpg",
     type: "image",
+    alt: "Residential deck and patio cleaning in Cupertino"
   },
   {
     src: "https://res.cloudinary.com/dbdrkehcp/image/upload/v1783653249/image2_1_dblgrn.jpg",
     type: "image",
+    alt: "Eco-friendly exterior house washing results in Palo Alto"
   },
   {
     src: "https://res.cloudinary.com/dbdrkehcp/image/upload/v1783653255/image3_1_qftyws.jpg",
     type: "image",
+    alt: "Before and after brick and pavement power washing in Campbell"
   }
 ];
 
 const Portfolio: React.FC = () => {
-  const [selectedProject, setSelectedProject] = useState<{src: string, type: string} | null>(null);
+  const [selectedProject, setSelectedProject] = useState<{src: string, type: string, alt?: string} | null>(null);
 
   return (
     <section id="portfolio" className="py-24 relative overflow-hidden bg-white">
@@ -82,11 +90,13 @@ const Portfolio: React.FC = () => {
                   muted
                   loop
                   playsInline
+                  aria-label={project.alt}
                 />
               ) : (
-                <div 
-                  className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105"
-                  style={{ backgroundImage: `url(${project.src})` }}
+                <img 
+                  className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  src={project.src}
+                  alt={project.alt}
                 />
               )}
               {/* Subtle overlay on hover to indicate clickability */}
@@ -130,7 +140,7 @@ const Portfolio: React.FC = () => {
               ) : (
                 <img
                   src={selectedProject.src}
-                  alt="Portfolio Enlarge"
+                  alt={selectedProject.alt || "Portfolio Enlarge"}
                   className="w-full h-full max-h-[90vh] object-contain rounded-2xl"
                 />
               )}

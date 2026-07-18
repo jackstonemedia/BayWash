@@ -63,39 +63,15 @@ const SocialProof: React.FC = () => {
 
         {/* Carousel Container */}
         <div className="w-full relative py-4">
-             
-             <div className="flex w-full overflow-hidden">
-                {/* Track 1 */}
-                <div className="flex shrink-0 gap-6 animate-infinite-scroll pl-6">
-                    {reviews.map((review, i) => (
-                        <ReviewCard key={`r1-${i}`} review={review} />
-                    ))}
-                    {reviews.map((review, i) => (
-                        <ReviewCard key={`r2-${i}`} review={review} />
-                    ))}
-                </div>
-                 {/* Track 2 (Duplicate for seamless loop) */}
-                <div className="flex shrink-0 gap-6 animate-infinite-scroll pl-6" aria-hidden="true">
-                    {reviews.map((review, i) => (
-                        <ReviewCard key={`r1b-${i}`} review={review} />
-                    ))}
-                    {reviews.map((review, i) => (
-                        <ReviewCard key={`r2b-${i}`} review={review} />
-                    ))}
-                </div>
+             <div className="flex gap-6 overflow-x-auto pb-8 snap-x snap-mandatory px-6 scrollbar-hide">
+                  {reviews.map((review, i) => (
+                      <div key={i} className="snap-center shrink-0">
+                          <ReviewCard review={review} />
+                      </div>
+                  ))}
              </div>
         </div>
       </div>
-
-      <style>{`
-        @keyframes infinite-scroll {
-          from { transform: translateX(0); }
-          to { transform: translateX(-100%); }
-        }
-        .animate-infinite-scroll {
-          animation: infinite-scroll 60s linear infinite;
-        }
-      `}</style>
     </section>
   );
 };

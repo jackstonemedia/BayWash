@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "tsx server.ts",
-    "build": "vite build && esbuild server.ts --bundle --platform=node --format=cjs --packages=external --sourcemap --outfile=dist/server.cjs",
+    "build": "vite build && esbuild server.ts --bundle --platform=node --format=cjs --packages=external --sourcemap --outfile=dist/server.cjs && node scripts/prerender.js && node scripts/generate-sitemap.js",
     "start": "node dist/server.cjs"
   },
   "dependencies": {
@@ -21,6 +21,7 @@
     "@types/node": "^22.14.0",
     "@vitejs/plugin-react": "^5.0.0",
     "esbuild": "^0.28.1",
+    "puppeteer": "^25.3.0",
     "tsx": "^4.23.0",
     "typescript": "~5.8.2",
     "vite": "^6.2.0"
