@@ -1,3 +1,4 @@
+"use client";
 import React from 'react';
 import { motion } from 'framer-motion';
 import { ShieldCheck, Leaf, ThumbsUp, Award, Clock, Droplets, Zap, Sparkles } from 'lucide-react';

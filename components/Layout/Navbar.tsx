@@ -1,15 +1,16 @@
+"use client";
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 import { Menu, X } from 'lucide-react';
 
 const navLinks = [
-  { to: '/', label: 'Home' },
-  { to: '/portfolio', label: 'Portfolio' },
-  { to: '/residential', label: 'Residential' },
-  { to: '/commercial', label: 'Commercial' },
-  { to: '/faq', label: 'FAQ' },
-  { to: '/blog', label: 'Blog' },
+  { href: '/', label: 'Home' },
+  { href: '/portfolio', label: 'Portfolio' },
+  { href: '/residential', label: 'Residential' },
+  { href: '/commercial', label: 'Commercial' },
+  { href: '/faq', label: 'FAQ' },
+  { href: '/blog', label: 'Blog' },
 ];
 
 const Navbar: React.FC = () => {
@@ -25,7 +26,7 @@ const Navbar: React.FC = () => {
       <div className="w-full px-6 h-16 flex items-center justify-between">
 
         {/* Logo — left edge */}
-        <Link to="/" className="flex items-center h-full py-2 shrink-0">
+        <Link href="/" className="flex items-center h-full py-2 shrink-0">
           <img
             src="https://res.cloudinary.com/dbdrkehcp/image/upload/v1783603884/image1_boldb2.png"
             alt="BayWash Logo"
@@ -35,10 +36,10 @@ const Navbar: React.FC = () => {
 
         {/* Desktop nav — right edge */}
         <div className="hidden md:flex items-center gap-8">
-          {navLinks.map(({ to, label }) => (
+          {navLinks.map(({ href, label }) => (
             <Link
-              key={to}
-              to={to}
+              key={href}
+              href={href}
               className="text-sm font-bold text-slate-700 hover:text-blue-600 transition-colors uppercase tracking-wide"
             >
               {label}
@@ -73,10 +74,10 @@ const Navbar: React.FC = () => {
             className="md:hidden overflow-hidden border-t border-slate-200 bg-white"
           >
             <div className="flex flex-col px-6 py-4 gap-1">
-              {navLinks.map(({ to, label }) => (
+              {navLinks.map(({ href, label }) => (
                 <Link
-                  key={to}
-                  to={to}
+                  key={href}
+                  href={href}
                   onClick={() => setMobileOpen(false)}
                   className="text-sm font-bold text-slate-700 hover:text-blue-600 py-3 border-b border-slate-100 last:border-none uppercase tracking-wide transition-colors"
                 >

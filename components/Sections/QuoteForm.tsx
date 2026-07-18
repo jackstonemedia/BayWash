@@ -1,3 +1,4 @@
+"use client";
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Send, CheckCircle2, Loader2 } from 'lucide-react';
@@ -24,7 +25,7 @@ const QuoteForm: React.FC = () => {
     setError('');
 
     try {
-      const clientWebhookUrl = import.meta.env.VITE_WEBHOOK_URL;
+      const clientWebhookUrl = process.env.NEXT_PUBLIC_WEBHOOK_URL;
       
       if (clientWebhookUrl) {
         // Send directly from the browser to support localhost webhooks on the user's machine
