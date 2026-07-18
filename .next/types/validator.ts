@@ -36,10 +36,154 @@ type LayoutConfig<Route extends LayoutRoutes = LayoutRoutes> = {
 }
 
 
+// Validate ../../app/blog/before-after-showcase/page.tsx
+{
+  type __IsExpected<Specific extends AppPageConfig<"/blog/before-after-showcase">> = Specific
+  const handler = {} as typeof import("../../app/blog/before-after-showcase/page.js")
+  type __Check = __IsExpected<typeof handler>
+  // @ts-ignore
+  type __Unused = __Check
+}
+
+// Validate ../../app/blog/commercial-pressure-washing/page.tsx
+{
+  type __IsExpected<Specific extends AppPageConfig<"/blog/commercial-pressure-washing">> = Specific
+  const handler = {} as typeof import("../../app/blog/commercial-pressure-washing/page.js")
+  type __Check = __IsExpected<typeof handler>
+  // @ts-ignore
+  type __Unused = __Check
+}
+
+// Validate ../../app/blog/commercial-property-maintenance/page.tsx
+{
+  type __IsExpected<Specific extends AppPageConfig<"/blog/commercial-property-maintenance">> = Specific
+  const handler = {} as typeof import("../../app/blog/commercial-property-maintenance/page.js")
+  type __Check = __IsExpected<typeof handler>
+  // @ts-ignore
+  type __Unused = __Check
+}
+
+// Validate ../../app/blog/concrete-cleaning/page.tsx
+{
+  type __IsExpected<Specific extends AppPageConfig<"/blog/concrete-cleaning">> = Specific
+  const handler = {} as typeof import("../../app/blog/concrete-cleaning/page.js")
+  type __Check = __IsExpected<typeof handler>
+  // @ts-ignore
+  type __Unused = __Check
+}
+
+// Validate ../../app/blog/deck-cleaning/page.tsx
+{
+  type __IsExpected<Specific extends AppPageConfig<"/blog/deck-cleaning">> = Specific
+  const handler = {} as typeof import("../../app/blog/deck-cleaning/page.js")
+  type __Check = __IsExpected<typeof handler>
+  // @ts-ignore
+  type __Unused = __Check
+}
+
+// Validate ../../app/blog/driveway-cleaning/page.tsx
+{
+  type __IsExpected<Specific extends AppPageConfig<"/blog/driveway-cleaning">> = Specific
+  const handler = {} as typeof import("../../app/blog/driveway-cleaning/page.js")
+  type __Check = __IsExpected<typeof handler>
+  // @ts-ignore
+  type __Unused = __Check
+}
+
+// Validate ../../app/blog/fence-cleaning/page.tsx
+{
+  type __IsExpected<Specific extends AppPageConfig<"/blog/fence-cleaning">> = Specific
+  const handler = {} as typeof import("../../app/blog/fence-cleaning/page.js")
+  type __Check = __IsExpected<typeof handler>
+  // @ts-ignore
+  type __Unused = __Check
+}
+
+// Validate ../../app/blog/gutter-brightening/page.tsx
+{
+  type __IsExpected<Specific extends AppPageConfig<"/blog/gutter-brightening">> = Specific
+  const handler = {} as typeof import("../../app/blog/gutter-brightening/page.js")
+  type __Check = __IsExpected<typeof handler>
+  // @ts-ignore
+  type __Unused = __Check
+}
+
+// Validate ../../app/blog/house-washing-san-jose/page.tsx
+{
+  type __IsExpected<Specific extends AppPageConfig<"/blog/house-washing-san-jose">> = Specific
+  const handler = {} as typeof import("../../app/blog/house-washing-san-jose/page.js")
+  type __Check = __IsExpected<typeof handler>
+  // @ts-ignore
+  type __Unused = __Check
+}
+
+// Validate ../../app/blog/page.tsx
+{
+  type __IsExpected<Specific extends AppPageConfig<"/blog">> = Specific
+  const handler = {} as typeof import("../../app/blog/page.js")
+  type __Check = __IsExpected<typeof handler>
+  // @ts-ignore
+  type __Unused = __Check
+}
+
+// Validate ../../app/blog/roof-cleaning/page.tsx
+{
+  type __IsExpected<Specific extends AppPageConfig<"/blog/roof-cleaning">> = Specific
+  const handler = {} as typeof import("../../app/blog/roof-cleaning/page.js")
+  type __Check = __IsExpected<typeof handler>
+  // @ts-ignore
+  type __Unused = __Check
+}
+
+// Validate ../../app/blog/seasonal-cleaning-guide/page.tsx
+{
+  type __IsExpected<Specific extends AppPageConfig<"/blog/seasonal-cleaning-guide">> = Specific
+  const handler = {} as typeof import("../../app/blog/seasonal-cleaning-guide/page.js")
+  type __Check = __IsExpected<typeof handler>
+  // @ts-ignore
+  type __Unused = __Check
+}
+
+// Validate ../../app/blog/soft-washing-explained/page.tsx
+{
+  type __IsExpected<Specific extends AppPageConfig<"/blog/soft-washing-explained">> = Specific
+  const handler = {} as typeof import("../../app/blog/soft-washing-explained/page.js")
+  type __Check = __IsExpected<typeof handler>
+  // @ts-ignore
+  type __Unused = __Check
+}
+
 // Validate ../../app/commercial/page.tsx
 {
   type __IsExpected<Specific extends AppPageConfig<"/commercial">> = Specific
   const handler = {} as typeof import("../../app/commercial/page.js")
+  type __Check = __IsExpected<typeof handler>
+  // @ts-ignore
+  type __Unused = __Check
+}
+
+// Validate ../../app/faq/page.tsx
+{
+  type __IsExpected<Specific extends AppPageConfig<"/faq">> = Specific
+  const handler = {} as typeof import("../../app/faq/page.js")
+  type __Check = __IsExpected<typeof handler>
+  // @ts-ignore
+  type __Unused = __Check
+}
+
+// Validate ../../app/house-washing-cupertino/page.tsx
+{
+  type __IsExpected<Specific extends AppPageConfig<"/house-washing-cupertino">> = Specific
+  const handler = {} as typeof import("../../app/house-washing-cupertino/page.js")
+  type __Check = __IsExpected<typeof handler>
+  // @ts-ignore
+  type __Unused = __Check
+}
+
+// Validate ../../app/house-washing-san-jose/page.tsx
+{
+  type __IsExpected<Specific extends AppPageConfig<"/house-washing-san-jose">> = Specific
+  const handler = {} as typeof import("../../app/house-washing-san-jose/page.js")
   type __Check = __IsExpected<typeof handler>
   // @ts-ignore
   type __Unused = __Check
@@ -63,10 +207,100 @@ type LayoutConfig<Route extends LayoutRoutes = LayoutRoutes> = {
   type __Unused = __Check
 }
 
+// Validate ../../app/pressure-washing-campbell/page.tsx
+{
+  type __IsExpected<Specific extends AppPageConfig<"/pressure-washing-campbell">> = Specific
+  const handler = {} as typeof import("../../app/pressure-washing-campbell/page.js")
+  type __Check = __IsExpected<typeof handler>
+  // @ts-ignore
+  type __Unused = __Check
+}
+
+// Validate ../../app/pressure-washing-fremont/page.tsx
+{
+  type __IsExpected<Specific extends AppPageConfig<"/pressure-washing-fremont">> = Specific
+  const handler = {} as typeof import("../../app/pressure-washing-fremont/page.js")
+  type __Check = __IsExpected<typeof handler>
+  // @ts-ignore
+  type __Unused = __Check
+}
+
+// Validate ../../app/pressure-washing-los-altos/page.tsx
+{
+  type __IsExpected<Specific extends AppPageConfig<"/pressure-washing-los-altos">> = Specific
+  const handler = {} as typeof import("../../app/pressure-washing-los-altos/page.js")
+  type __Check = __IsExpected<typeof handler>
+  // @ts-ignore
+  type __Unused = __Check
+}
+
+// Validate ../../app/pressure-washing-los-gatos/page.tsx
+{
+  type __IsExpected<Specific extends AppPageConfig<"/pressure-washing-los-gatos">> = Specific
+  const handler = {} as typeof import("../../app/pressure-washing-los-gatos/page.js")
+  type __Check = __IsExpected<typeof handler>
+  // @ts-ignore
+  type __Unused = __Check
+}
+
+// Validate ../../app/pressure-washing-milpitas/page.tsx
+{
+  type __IsExpected<Specific extends AppPageConfig<"/pressure-washing-milpitas">> = Specific
+  const handler = {} as typeof import("../../app/pressure-washing-milpitas/page.js")
+  type __Check = __IsExpected<typeof handler>
+  // @ts-ignore
+  type __Unused = __Check
+}
+
+// Validate ../../app/pressure-washing-mountain-view/page.tsx
+{
+  type __IsExpected<Specific extends AppPageConfig<"/pressure-washing-mountain-view">> = Specific
+  const handler = {} as typeof import("../../app/pressure-washing-mountain-view/page.js")
+  type __Check = __IsExpected<typeof handler>
+  // @ts-ignore
+  type __Unused = __Check
+}
+
+// Validate ../../app/pressure-washing-palo-alto/page.tsx
+{
+  type __IsExpected<Specific extends AppPageConfig<"/pressure-washing-palo-alto">> = Specific
+  const handler = {} as typeof import("../../app/pressure-washing-palo-alto/page.js")
+  type __Check = __IsExpected<typeof handler>
+  // @ts-ignore
+  type __Unused = __Check
+}
+
+// Validate ../../app/pressure-washing-santa-clara/page.tsx
+{
+  type __IsExpected<Specific extends AppPageConfig<"/pressure-washing-santa-clara">> = Specific
+  const handler = {} as typeof import("../../app/pressure-washing-santa-clara/page.js")
+  type __Check = __IsExpected<typeof handler>
+  // @ts-ignore
+  type __Unused = __Check
+}
+
+// Validate ../../app/pressure-washing-saratoga/page.tsx
+{
+  type __IsExpected<Specific extends AppPageConfig<"/pressure-washing-saratoga">> = Specific
+  const handler = {} as typeof import("../../app/pressure-washing-saratoga/page.js")
+  type __Check = __IsExpected<typeof handler>
+  // @ts-ignore
+  type __Unused = __Check
+}
+
 // Validate ../../app/residential/page.tsx
 {
   type __IsExpected<Specific extends AppPageConfig<"/residential">> = Specific
   const handler = {} as typeof import("../../app/residential/page.js")
+  type __Check = __IsExpected<typeof handler>
+  // @ts-ignore
+  type __Unused = __Check
+}
+
+// Validate ../../app/roof-cleaning-sunnyvale/page.tsx
+{
+  type __IsExpected<Specific extends AppPageConfig<"/roof-cleaning-sunnyvale">> = Specific
+  const handler = {} as typeof import("../../app/roof-cleaning-sunnyvale/page.js")
   type __Check = __IsExpected<typeof handler>
   // @ts-ignore
   type __Unused = __Check
