@@ -8,6 +8,8 @@ const navLinks = [
   { to: '/portfolio', label: 'Portfolio' },
   { to: '/residential', label: 'Residential' },
   { to: '/commercial', label: 'Commercial' },
+  { to: '/faq', label: 'FAQ' },
+  { to: '/blog', label: 'Blog' },
 ];
 
 const Navbar: React.FC = () => {
